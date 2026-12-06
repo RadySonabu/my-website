@@ -1,9 +1,12 @@
+import phTrendsJson from "./data/ph-trends.json";
 import ContactForm from "./components/ContactForm";
 import Logo from "./components/Logo";
 import ProjectCarousel from "./components/ProjectCarousel";
 import ProjectsGrid from "./components/ProjectsGrid";
 import ScrollReveal from "./components/ScrollReveal";
+import PhTrendsSection from "./components/PhTrendsSection";
 import ServicesSection from "./components/ServicesSection";
+import { parsePhTrends } from "./lib/ph-trends";
 import { getAllProjects } from "./lib/projects";
 
 const NAV_LINKS = [
@@ -11,8 +14,13 @@ const NAV_LINKS = [
   { href: "#projects", label: "Projects" },
   { href: "#about", label: "About" },
   { href: "#services", label: "Services" },
+  { href: "#trends", label: "Trends" },
   { href: "#contact", label: "Contact" },
 ] as const;
+
+// Parsed once when the module loads. Invalid or empty data hides the section and its
+// nav link instead of breaking the page.
+const phTrends = parsePhTrends(phTrendsJson);
 
 export default async function Home() {
   const projects = await getAllProjects();
@@ -28,7 +36,7 @@ export default async function Home() {
             <Logo />
           </a>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-            {NAV_LINKS.map((link) => (
+            {NAV_LINKS.filter((link) => phTrends || link.href !== "#trends").map((link) => (
               <a
                 key={link.href}
                 href={link.href}
@@ -272,6 +280,22 @@ export default async function Home() {
             </div>
           </ScrollReveal>
         </section>
+
+        {phTrends ? (
+          <section
+            id="trends"
+            className="mx-auto max-w-5xl px-6 py-24 sm:px-10 lg:px-16"
+          >
+            <ScrollReveal>
+              <h2 className="text-center text-3xl font-semibold tracking-tight sm:text-4xl">
+                What&apos;s Trending in the Philippines
+              </h2>
+              <div className="mt-6">
+                <PhTrendsSection data={phTrends} />
+              </div>
+            </ScrollReveal>
+          </section>
+        ) : null}
 
         <section
           id="contact"

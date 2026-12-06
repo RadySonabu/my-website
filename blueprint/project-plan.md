@@ -13,6 +13,7 @@ Create a company portfolio website for Ubanox, an AI solutions company, to showc
   - Grid must scale gracefully from 1 project up to 20+ (no hardcoded layout assumptions; consider pagination or "load more" if it grows large)
 - **SEO & discoverability** — metadata, structured data, and real company content so search results surface for company and service searches (e.g. "Ubanox", "AI solutions company", "AI development", "Philippines")
 - **Services section** — static content section listing Ubanox's service lines: custom software/web development (Next.js/React), AI integration & automation (LLM features, chatbots, agents, workflow automation), data & backend systems (APIs, databases, pipelines), consulting/strategy, marketing, UI/UX design, and training/workshops. Engagement model is end-to-end (idea to launch). No admin editing, no storage — same tier as the About section.
+- **PH trends section** - "What's Trending in the Philippines" section listing 6 to 12 current Philippine trends (title, category, short original summary, source link, date spotted, last-updated time). Content lives in `app/data/ph-trends.json`, validated by a Zod schema in `app/lib/ph-trends.ts`, and is refreshed twice daily by the scheduled task described in `AGENTS.md` ("Scheduled PH trends updates"). Rendered as plain text only; the section hides itself if the data is missing or invalid. No admin editing, no Redis.
 - **Contact** — contact form section (part of the single-page scroll)
 - **Admin page (secret route)**
   - Login: password-based, bcrypt-hashed, compared server-side
@@ -62,9 +63,9 @@ The site itself doesn't process payments or subscriptions - it's a marketing/por
 ## 7. UI/UX
 - **Tone**: Dark, moody, high-contrast — minimalist but distinctive
 - **Motion**: Subtle fade/slide-in animations on scroll — restrained, not flashy
-- **Navigation**: Single-page scroll (Home/About/Services/Contact) with anchor links; Projects section links out to standalone detail pages
+- **Navigation**: Single-page scroll (Home/About/Services/Trends/Contact) with anchor links; Projects section links out to standalone detail pages
 - **Admin UI**: Functional/plain — no need to match public site polish
 - **About section**: uses real company content (not placeholder), written to naturally surface company/service keywords for search
 
 ## 8. Deployment
-GitHub → Vercel auto-deploy on push to main branch. Estimated cost: $0/month (Hobby + Upstash free tier), aside from minor one-time Claude Haiku API usage during content drafting.
+GitHub → Vercel auto-deploy on push to main branch. Estimated cost: $0/month (Hobby + Upstash free tier), aside from minor one-time Claude Haiku API usage during content drafting. The PH trends data file is the one exception to reviewed changes: the scheduled task commits and pushes only that file to main twice daily, which triggers a Vercel deploy each time (about 60 deploys/month, within Hobby limits).
