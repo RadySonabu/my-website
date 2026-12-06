@@ -198,6 +198,7 @@ checks do not make the Blueprint unusable.
 - Lint: `npm run lint`
 - Test: `npm run test` (Vitest)
 - Test watch: `npm run test:watch`
+- Verify: `npm run verify` (tests, then build; typecheck runs inside `next build`). GitHub Actions runs the same command in `.github/workflows/verify.yml` on pull requests and on pushes to `main` and to `feature/`, `fix/`, and `rollback/` branches.
 
 Browser testing is also opt-in. Run `/browser-tests` or `$browser-tests` to add
 or normalize a browser harness and document its exact command as `Browser

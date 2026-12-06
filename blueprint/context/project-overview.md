@@ -1,6 +1,6 @@
 # my-website - Project Overview
 
-<!-- blueprint:source-hash 49cb9961ea32f72a2706f6b634e598db18dbd4e4fe843fdcfef217c817bf4ce0 -->
+<!-- blueprint:source-hash 4648ded09a10d1b5421584eefe6c209f15ae8d1010ce2064c75e29c9a553e7bd -->
 
 > A company portfolio website for Ubanox, an AI solutions company, showcasing
 > projects and services to prospective clients, with a private admin area for
@@ -46,7 +46,7 @@ that friction.
 7. **Admin project management** - create/edit/delete project records (writes
    to Redis) from the admin UI, split into a dashboard list (7a), create
    form (7b), edit form (7c), and delete action (7d).
-9. **Services section** *(next up)* - a "Services" section in the single-page
+9. **Services section** - a "Services" section in the single-page
    scroll site listing Ubanox's service lines: custom software/web
    development (Next.js/React), AI integration & automation (LLM features,
    chatbots, agents, workflow automation), data & backend systems (APIs,
@@ -54,6 +54,14 @@ that friction.
    training/workshops. Engagement model is end-to-end (idea to launch).
    Static content only - no admin editing, no storage, same tier as the
    About section.
+10. **PH trends section** - a "What's Trending in the
+   Philippines" section on the single-page scroll site listing 6 to 12
+   current Philippine trends. Rendered as plain text from
+   `app/data/ph-trends.json`, validated by a Zod schema in
+   `app/lib/ph-trends.ts`; the section hides itself if the data is missing,
+   empty, or invalid. Refreshed twice daily by the scheduled task described
+   in `AGENTS.md` ("Scheduled PH trends updates"). No admin editing, no
+   Redis.
 
 ## Data model
 
@@ -86,6 +94,28 @@ Deferred (post-MVP, no migration needed to add later): `images` (array of
 additional screenshots), `order` (number, manual sort control), `status`
 (`"published"` | `"draft"`).
 
+### PH trends data (feature 10)
+
+Stored as a committed JSON file, `app/data/ph-trends.json`, not in Redis.
+**Load-bearing**: the scheduled task writes this shape and the schema in
+`app/lib/ph-trends.ts` is the contract it is checked against.
+
+- `updatedAt` (string, ISO 8601 with `+08:00` offset) - shown as
+  "Last updated" in PHT
+- `trends` (array, 0 to 12 items) of:
+  - `id` (string, kebab-case slug) - stable React key
+  - `title` (string, 1 to 80 chars)
+  - `category` (enum) - `Social media`, `News`, `Entertainment`, `Sports`,
+    `Tech`, `Music`, `Lifestyle`
+  - `summary` (string, 1 to 280 chars) - original wording, plain text
+  - `sourceName` (string, 1 to 60 chars)
+  - `sourceUrl` (string, `https://` URL only)
+  - `spottedOn` (string, `YYYY-MM-DD`)
+  - `isNew` (boolean, optional) - set by the PM run for items added since
+    the AM run
+
+Text fields reject HTML tags and markdown link syntax.
+
 ## Tech stack
 
 - **Next.js** - framework (App Router, no `src/` directory)
@@ -116,7 +146,7 @@ delivered off-site.
 - **Tone** - dark, moody, high-contrast; minimalist but distinctive
 - **Motion** - subtle fade/slide-in animations on scroll; restrained, not
   flashy
-- **Navigation** - single-page scroll (Home/About/Services/Contact) with
+- **Navigation** - single-page scroll (Home/About/Services/Trends/Contact) with
   anchor links; the Projects section links out to standalone detail pages
 - **Admin UI** - functional/plain; does not need to match the public site's
   polish
@@ -127,7 +157,7 @@ delivered off-site.
 
 Routes:
 
-- `/` - single-page scroll site (Home/About/Services/Contact, Projects grid)
+- `/` - single-page scroll site (Home/About/Services/Trends/Contact, Projects grid)
 - `/projects/[slug]` - project detail page
 - admin route - secret, unlinked path; not documented here per the plan's
   intent to keep it undiscoverable
@@ -140,6 +170,10 @@ Routes:
 - **Build** - `next build` (Vercel default detection, no `vercel.json` needed)
 - **Env vars** (names only) - Upstash Redis connection credentials, admin
   password hash, Gmail App Password for Nodemailer SMTP, Claude Haiku API key
+- **Automated content** - the scheduled PH trends task commits and pushes
+  only `app/data/ph-trends.json` to `main` twice daily (rules in
+  `AGENTS.md`), triggering a Vercel deploy each time (about 60/month,
+  within Hobby limits). Every other change goes through the reviewed loop.
 - **Cost** - currently $0/month (Vercel Hobby + Upstash free tier), aside from
   minor one-time Claude Haiku API usage during content drafting - pending the
   Hobby-tier commercial-use question above

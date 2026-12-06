@@ -1,0 +1,59 @@
+{
+  "updatedAt": "2026-12-07T05:30:00+08:00",
+  "trends": [
+    {
+      "id": "creamline-12th-pvl-title",
+      "title": "Creamline wins a record 12th PVL championship",
+      "category": "Sports",
+      "summary": "The Cool Smashers swept Farm Fresh in the All-Filipino Conference finals without dropping a set, bouncing back from a mid-conference slump to extend their record title count.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/sports/volleyball/1011355/pvl-creamline-stamps-class-vs-farm-fresh-for-record-extending-12th-title/story/",
+      "spottedOn": "2026-12-02"
+    },
+    {
+      "id": "gilas-world-cup-hopes-cebu",
+      "title": "Gilas World Cup hopes now hinge on the final window in Cebu",
+      "category": "Sports",
+      "summary": "After falling to Iran in the fifth qualifying window, Gilas Pilipinas likely needs a clean sweep of its last two games in Cebu next year to stay in the race for the 2027 FIBA World Cup.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/11/30/mission-possible-gilas-faces-bumpy-world-cup-journey",
+      "spottedOn": "2026-11-30"
+    },
+    {
+      "id": "track-asia-cup-tagaytay",
+      "title": "Filipino cyclists medal at the Track Asia Cup in Tagaytay",
+      "category": "Sports",
+      "summary": "Two Filipino squads took silver and bronze in the team sprint, finishing just behind Indonesia, as Tagaytay's velodrome hosted an international track cycling meet.",
+      "sourceName": "Sports Bytes Philippines",
+      "sourceUrl": "https://sportsbytes.com.ph/2026/12/06/track-asia-cup-philippines-team-sprint-silver-bronze/",
+      "spottedOn": "2026-12-06"
+    },
+    {
+      "id": "glorietta-christmas-tree-meme",
+      "title": "Glorietta's giant Christmas tree sparks a playful online trend",
+      "category": "Social media",
+      "summary": "A post claiming credit for the mall's towering tree snowballed into a meme, with shoppers jokingly taking credit too, before the engineer who signed off on its structural plans spoke up.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/11/27/gloriettas-engineer-boyfriend-christmas-tree-takes-over-social-media",
+      "spottedOn": "2026-11-27"
+    },
+    {
+      "id": "pbb-nbi-complaint-online-posts",
+      "title": "Pinoy Big Brother takes malicious online posts to the NBI",
+      "category": "Entertainment",
+      "summary": "The reality show filed a complaint with the National Bureau of Investigation over harmful posts circulating online, a move that has fans discussing online accountability.",
+      "sourceName": "GMA Entertainment",
+      "sourceUrl": "https://www.gmanetwork.com/entertainment/showbiznews/pinoy-big-brother-files-complaint-with-nbi-over-malicious-posts-online/141896",
+      "spottedOn": "2026-12-05"
+    },
+    {
+      "id": "will-ashley-paborito-mv",
+      "title": "Will Ashley releases the music video for Paborito",
+      "category": "Music",
+      "summary": "The Kapuso actor and singer dropped the official video for his song Paborito, giving fans a new clip to share during the holiday season.",
+      "sourceName": "GMA Entertainment",
+      "sourceUrl": "https://www.gmanetwork.com/entertainment/showbiznews/will-ashleys-paborito-official-music-video-is-out-now/141898",
+      "spottedOn": "2026-12-05"
+    }
+  ]
+}
