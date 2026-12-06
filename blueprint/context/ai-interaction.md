@@ -137,6 +137,7 @@ branch.
 - Use conventional commit messages (feat:, fix:, chore:, etc.)
 - Keep commits focused (one feature/fix per commit)
 - Never put "Generated with Claude" or any AI attribution in commit messages
+- Exception: the scheduled PH trends update in AGENTS.md may commit and push its one data file.
 
 ## When Stuck
 
