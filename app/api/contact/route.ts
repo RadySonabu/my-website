@@ -1,7 +1,6 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { contactFormSchema, isSubmittedTooFast } from "@/app/lib/contact";
-import { isContactRateLimited } from "@/app/lib/rateLimit";
 import { verifyTurnstileToken } from "@/app/lib/turnstile";
 import {
   contactAutoReplyEmail,
@@ -30,13 +29,6 @@ export async function POST(request: Request) {
   }
 
   const forwardedFor = request.headers.get("x-forwarded-for");
-
-  if (await isContactRateLimited(forwardedFor)) {
-    return NextResponse.json(
-      { error: "Too many requests. Please try again later." },
-      { status: 429 },
-    );
-  }
 
   const turnstileOk = await verifyTurnstileToken(
     parsed.data.turnstileToken,

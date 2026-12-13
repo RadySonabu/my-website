@@ -19,7 +19,7 @@ export async function generateMetadata({
     return {};
   }
 
-  return { title: `${project.title} - my-website` };
+  return { title: `${project.title} - Ubanox` };
 }
 
 export default async function ProjectDetailPage({
