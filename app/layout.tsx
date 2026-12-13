@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import PersonJsonLd from "./components/PersonJsonLd";
+import OrganizationJsonLd from "./components/OrganizationJsonLd";
+import { SITE_DESCRIPTION, SITE_TITLE, SITE_URL } from "./lib/seo";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,25 +15,23 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ardyubanos.vercel.app"),
-  title: "Ardy Ubanos - AI Developer & Python Developer, Philippines",
-  description:
-    "Ardy Ubanos is a Senior Software Engineer and part-time Faculty Lecturer based in Metro Manila, Philippines, building Python backends and AI/LLM-powered products.",
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Ardy Ubanos - AI Developer & Python Developer, Philippines",
-    description:
-      "Senior Software Engineer and part-time Faculty Lecturer based in Metro Manila, Philippines, building Python backends and AI/LLM-powered products.",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
     url: "/",
+    siteName: "Ubanox",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Ardy Ubanos - AI Developer & Python Developer, Philippines",
-    description:
-      "Senior Software Engineer and part-time Faculty Lecturer based in Metro Manila, Philippines, building Python backends and AI/LLM-powered products.",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
   },
 };
 
@@ -43,7 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <PersonJsonLd />
+        <OrganizationJsonLd />
         {children}
       </body>
     </html>
