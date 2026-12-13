@@ -1,113 +1,48 @@
-import { afterEach, describe, expect, it, vi, beforeEach } from "vitest";
-
-vi.mock("./redis", () => ({
-  redis: { get: vi.fn() },
-  isRedisConfigured: vi.fn(),
-}));
-
-import { isRedisConfigured, redis } from "./redis";
+import { describe, expect, it } from "vitest";
+import { PROJECTS } from "../data/projects";
 import { getAllProjects, getProjectBySlug } from "./projects";
 
-const mockGet = vi.mocked(redis.get);
-const mockIsRedisConfigured = vi.mocked(isRedisConfigured);
-
-beforeEach(() => {
-  mockGet.mockReset();
-  mockIsRedisConfigured.mockReset();
-  mockIsRedisConfigured.mockReturnValue(true);
-  vi.stubEnv("VERCEL", "");
-});
-
-afterEach(() => {
-  vi.unstubAllEnvs();
-  vi.restoreAllMocks();
-});
-
-describe("when Redis is not configured", () => {
-  beforeEach(() => {
-    mockIsRedisConfigured.mockReturnValue(false);
-    vi.spyOn(console, "warn").mockImplementation(() => {});
+describe("project data", () => {
+  it("has at least one project", () => {
+    expect(PROJECTS.length).toBeGreaterThan(0);
   });
 
-  it("getAllProjects returns an empty array without calling Redis", async () => {
-    expect(await getAllProjects()).toEqual([]);
-    expect(mockGet).not.toHaveBeenCalled();
+  it("uses unique, URL-safe slugs", () => {
+    const slugs = PROJECTS.map((project) => project.slug);
+    expect(new Set(slugs).size).toBe(slugs.length);
+    for (const slug of slugs) {
+      expect(slug).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+    }
   });
 
-  it("getProjectBySlug returns undefined without calling Redis", async () => {
-    expect(await getProjectBySlug("one")).toBeUndefined();
-    expect(mockGet).not.toHaveBeenCalled();
-  });
-
-  it("throws on Vercel instead of returning nothing", async () => {
-    vi.stubEnv("VERCEL", "1");
-    await expect(getAllProjects()).rejects.toThrow(/Redis is not configured/);
-    await expect(getProjectBySlug("one")).rejects.toThrow(/Redis is not configured/);
-    expect(mockGet).not.toHaveBeenCalled();
+  it("fills every required field", () => {
+    for (const project of PROJECTS) {
+      for (const field of ["title", "summary", "description", "role", "year"] as const) {
+        expect(project[field].trim(), `${project.slug}.${field}`).not.toBe("");
+      }
+    }
   });
 });
 
 describe("getAllProjects", () => {
-  it("returns an empty array when the index is missing", async () => {
-    mockGet.mockResolvedValueOnce(null);
-    expect(await getAllProjects()).toEqual([]);
-  });
+  it("returns every project with featured ones first", async () => {
+    const projects = await getAllProjects();
+    expect(projects).toHaveLength(PROJECTS.length);
 
-  it("returns an empty array when the index is empty", async () => {
-    mockGet.mockResolvedValueOnce([]);
-    expect(await getAllProjects()).toEqual([]);
-  });
-
-  it("returns all projects listed in the index", async () => {
-    const projectOne = {
-      slug: "one",
-      title: "One",
-      summary: "",
-      description: "",
-      techStack: [],
-      role: "",
-      year: "",
-      featured: false,
-    };
-    const projectTwo = {
-      slug: "two",
-      title: "Two",
-      summary: "",
-      description: "",
-      techStack: [],
-      role: "",
-      year: "",
-      featured: false,
-    };
-
-    mockGet
-      .mockResolvedValueOnce(["one", "two"])
-      .mockResolvedValueOnce(projectOne)
-      .mockResolvedValueOnce(projectTwo);
-
-    expect(await getAllProjects()).toEqual([projectOne, projectTwo]);
+    const firstNonFeatured = projects.findIndex((project) => !project.featured);
+    if (firstNonFeatured !== -1) {
+      expect(projects.slice(firstNonFeatured).some((project) => project.featured)).toBe(false);
+    }
   });
 });
 
 describe("getProjectBySlug", () => {
   it("returns the project for a known slug", async () => {
-    const project = {
-      slug: "one",
-      title: "One",
-      summary: "",
-      description: "",
-      techStack: [],
-      role: "",
-      year: "",
-      featured: false,
-    };
-    mockGet.mockResolvedValueOnce(project);
-
-    expect(await getProjectBySlug("one")).toEqual(project);
+    const [first] = PROJECTS;
+    expect(await getProjectBySlug(first.slug)).toEqual(first);
   });
 
-  it("returns undefined for a missing slug", async () => {
-    mockGet.mockResolvedValueOnce(null);
+  it("returns undefined for an unknown slug", async () => {
     expect(await getProjectBySlug("does-not-exist")).toBeUndefined();
   });
 });
