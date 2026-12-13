@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { redis } from "./redis";
+import { isRedisConfigured, redis } from "./redis";
 
 export type Project = {
   slug: string;
@@ -47,7 +47,21 @@ function projectKey(slug: string): string {
   return `project:${slug}`;
 }
 
+// CI builds have no Redis credentials, so reads there return nothing. On Vercel
+// the credentials must exist, so a missing one fails the build instead of
+// silently shipping an empty projects grid.
+function canReadProjects(): boolean {
+  if (isRedisConfigured()) return true;
+  if (process.env.VERCEL) {
+    throw new Error("Redis is not configured: set KV_REST_API_URL and KV_REST_API_TOKEN");
+  }
+  console.warn("[projects] Redis is not configured; returning no projects");
+  return false;
+}
+
 export async function getAllProjects(): Promise<Project[]> {
+  if (!canReadProjects()) return [];
+
   const slugs = (await redis.get<string[]>(INDEX_KEY)) ?? [];
   if (slugs.length === 0) {
     return [];
@@ -63,6 +77,8 @@ export async function getAllProjects(): Promise<Project[]> {
 export async function getProjectBySlug(
   slug: string,
 ): Promise<Project | undefined> {
+  if (!canReadProjects()) return undefined;
+
   const project = await redis.get<Project>(projectKey(slug));
   return project ?? undefined;
 }
