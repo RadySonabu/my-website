@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { PROJECTS } from "../data/projects";
 import { getAllProjects, getProjectBySlug } from "./projects";
@@ -20,6 +22,16 @@ describe("project data", () => {
       for (const field of ["title", "summary", "description", "role", "year"] as const) {
         expect(project[field].trim(), `${project.slug}.${field}`).not.toBe("");
       }
+    }
+  });
+});
+
+describe("project images", () => {
+  it("point to files that exist in public/", () => {
+    for (const project of PROJECTS) {
+      if (!project.image) continue;
+      expect(project.image, project.slug).toMatch(/^\/[a-z0-9/_.-]+$/);
+      expect(existsSync(join(process.cwd(), "public", project.image)), project.image).toBe(true);
     }
   });
 });

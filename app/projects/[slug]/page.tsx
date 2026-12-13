@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllProjects, getProjectBySlug } from "@/app/lib/projects";
@@ -39,6 +40,19 @@ export default async function ProjectDetailPage({
       <Link href="/" className="text-sm text-muted hover:text-foreground">
         &larr; Back
       </Link>
+
+      {project.image && (
+        <div className="relative mt-6 aspect-[2/1] overflow-hidden rounded-2xl border border-white/10">
+          <Image
+            src={project.image}
+            alt={`${project.title} preview`}
+            fill
+            unoptimized
+            priority
+            className="object-cover"
+          />
+        </div>
+      )}
 
       <h1 className="mt-6 text-4xl font-semibold tracking-tight">
         {project.title}

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import type { Project } from "../lib/projects";
@@ -18,8 +19,18 @@ function ProjectCard({ project }: { project: Project }) {
       href={`/projects/${project.slug}`}
       className="group flex h-[22rem] flex-col rounded-lg border border-white/10 p-5 transition-colors hover:border-white/30"
     >
-      <div className="flex h-32 shrink-0 items-center justify-center rounded-md bg-white/5 text-2xl font-semibold text-muted">
-        {initials(project.title)}
+      <div className="relative flex h-32 shrink-0 items-center justify-center overflow-hidden rounded-md bg-white/5 text-2xl font-semibold text-muted">
+        {project.image ? (
+          <Image
+            src={project.image}
+            alt=""
+            fill
+            unoptimized
+            className="object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+        ) : (
+          initials(project.title)
+        )}
       </div>
       <h3 className="mt-4 truncate text-lg font-semibold tracking-tight group-hover:text-foreground">
         {project.title}
