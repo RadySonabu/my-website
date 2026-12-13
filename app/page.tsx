@@ -1,5 +1,6 @@
 import phTrendsJson from "./data/ph-trends.json";
 import ContactForm from "./components/ContactForm";
+import HeroTrends from "./components/HeroTrends";
 import Logo from "./components/Logo";
 import ProjectCarousel from "./components/ProjectCarousel";
 import ProjectsGrid from "./components/ProjectsGrid";
@@ -123,6 +124,8 @@ export default async function Home() {
                   View Our Work
                 </a>
               </div>
+
+              {phTrends ? <HeroTrends data={phTrends} /> : null}
             </div>
 
             {projects.length > 0 && (
