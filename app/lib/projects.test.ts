@@ -1,16 +1,50 @@
-import { describe, expect, it, vi, beforeEach } from "vitest";
+import { afterEach, describe, expect, it, vi, beforeEach } from "vitest";
 
 vi.mock("./redis", () => ({
   redis: { get: vi.fn() },
+  isRedisConfigured: vi.fn(),
 }));
 
-import { redis } from "./redis";
+import { isRedisConfigured, redis } from "./redis";
 import { getAllProjects, getProjectBySlug } from "./projects";
 
 const mockGet = vi.mocked(redis.get);
+const mockIsRedisConfigured = vi.mocked(isRedisConfigured);
 
 beforeEach(() => {
   mockGet.mockReset();
+  mockIsRedisConfigured.mockReset();
+  mockIsRedisConfigured.mockReturnValue(true);
+  vi.stubEnv("VERCEL", "");
+});
+
+afterEach(() => {
+  vi.unstubAllEnvs();
+  vi.restoreAllMocks();
+});
+
+describe("when Redis is not configured", () => {
+  beforeEach(() => {
+    mockIsRedisConfigured.mockReturnValue(false);
+    vi.spyOn(console, "warn").mockImplementation(() => {});
+  });
+
+  it("getAllProjects returns an empty array without calling Redis", async () => {
+    expect(await getAllProjects()).toEqual([]);
+    expect(mockGet).not.toHaveBeenCalled();
+  });
+
+  it("getProjectBySlug returns undefined without calling Redis", async () => {
+    expect(await getProjectBySlug("one")).toBeUndefined();
+    expect(mockGet).not.toHaveBeenCalled();
+  });
+
+  it("throws on Vercel instead of returning nothing", async () => {
+    vi.stubEnv("VERCEL", "1");
+    await expect(getAllProjects()).rejects.toThrow(/Redis is not configured/);
+    await expect(getProjectBySlug("one")).rejects.toThrow(/Redis is not configured/);
+    expect(mockGet).not.toHaveBeenCalled();
+  });
 });
 
 describe("getAllProjects", () => {
