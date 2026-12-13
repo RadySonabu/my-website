@@ -1,59 +1,86 @@
 {
-  "updatedAt": "2026-12-07T05:30:00+08:00",
+  "updatedAt": "2026-12-14T00:45:00+08:00",
   "trends": [
     {
-      "id": "creamline-12th-pvl-title",
-      "title": "Creamline wins a record 12th PVL championship",
+      "id": "dotr-free-train-rides-christmas",
+      "title": "Free MRT and LRT rides return for the 12 days of Christmas",
+      "category": "Lifestyle",
+      "summary": "DOTr is opening LRT-1, LRT-2 and MRT-3 for free from Dec. 14 to 25, with a different group riding free each day, starting with senior citizens and ending with all commuters on Christmas Day.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2356427/dotr-offers-12-days-of-christmas-free-train-rides-from-dec-14-to-25",
+      "spottedOn": "2026-12-12"
+    },
+    {
+      "id": "nlex-first-pba-finals-vs-tnt",
+      "title": "NLEX reaches its first PBA Finals, setting up a clash with TNT",
       "category": "Sports",
-      "summary": "The Cool Smashers swept Farm Fresh in the All-Filipino Conference finals without dropping a set, bouncing back from a mid-conference slump to extend their record title count.",
+      "summary": "A one-point Game 4 win over Converge sent NLEX to its first-ever finals in the PBA Season 50 Governors' Cup, where TNT is waiting for the title series.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/11/nlex-finishes-off-converge-meets-tnt-in-governors-cup-finals",
+      "spottedOn": "2026-12-11"
+    },
+    {
+      "id": "filipino-diskarte-ai-advantage",
+      "title": "UP techpreneur says Filipino diskarte is an edge in the AI era",
+      "category": "Tech",
+      "summary": "A UP Diliman lecturer and tech founder argues that Filipinos' practical, creative problem-solving can help the country use AI to grow local industries, with AI supporting human expertise rather than replacing it.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2356468/up-techpreneur-filipino-diskarte-an-advantage-in-age-of-ai",
+      "spottedOn": "2026-12-12"
+    },
+    {
+      "id": "impeachment-verdict-dec-17",
+      "title": "Senate impeachment court targets Dec. 17 for VP Duterte verdict",
+      "category": "News",
+      "summary": "The impeachment court is aiming to announce its verdict in the trial of Vice President Sara Duterte on the evening of Dec. 17, and the proceedings remain one of the most discussed topics online.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2356482/impeachment-court-eyes-sara-duterte-trial-verdict-by-6-7-p-m-on-dec-17",
+      "spottedOn": "2026-12-12"
+    },
+    {
+      "id": "cicc-12-scams-of-christmas",
+      "title": "Authorities flag the 12 Scams of Christmas ahead of holiday shopping",
+      "category": "Tech",
+      "summary": "The CICC is warning Filipinos about a dozen common online scams this season, most tied to fake products and services, and is asking the public to report suspicious transactions to its 1326 hotline.",
       "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/sports/volleyball/1011355/pvl-creamline-stamps-class-vs-farm-fresh-for-record-extending-12th-title/story/",
-      "spottedOn": "2026-12-02"
+      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1012286/explainer-what-are-the-12-scams-of-istmas/story/",
+      "spottedOn": "2026-12-11"
     },
     {
-      "id": "gilas-world-cup-hopes-cebu",
-      "title": "Gilas World Cup hopes now hinge on the final window in Cebu",
-      "category": "Sports",
-      "summary": "After falling to Iran in the fifth qualifying window, Gilas Pilipinas likely needs a clean sweep of its last two games in Cebu next year to stay in the race for the 2027 FIBA World Cup.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/11/30/mission-possible-gilas-faces-bumpy-world-cup-journey",
-      "spottedOn": "2026-11-30"
+      "id": "bicam-2027-national-budget",
+      "title": "Congress opens bicam talks on the P7.2-trillion 2027 budget",
+      "category": "News",
+      "summary": "Senate and House negotiators have started reconciling their versions of next year's national budget, and budget watchdog groups were invited to observe the talks.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2356441/senate-house-begin-p7-2t-budget-bicam-amid-sharp-differences",
+      "spottedOn": "2026-12-12"
     },
     {
-      "id": "track-asia-cup-tagaytay",
-      "title": "Filipino cyclists medal at the Track Asia Cup in Tagaytay",
-      "category": "Sports",
-      "summary": "Two Filipino squads took silver and bronze in the team sprint, finishing just behind Indonesia, as Tagaytay's velodrome hosted an international track cycling meet.",
-      "sourceName": "Sports Bytes Philippines",
-      "sourceUrl": "https://sportsbytes.com.ph/2026/12/06/track-asia-cup-philippines-team-sprint-silver-bronze/",
-      "spottedOn": "2026-12-06"
+      "id": "nlex-barrier-less-tollgates",
+      "title": "Barrier-less tollgates debut on NLEx with slower traffic on day one",
+      "category": "News",
+      "summary": "NLEx switched to tollgates without barriers, but traffic moved more slowly than usual on the first day of the new setup.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2356334/day-1-of-barrier-less-tollgates-slows-nlex-flow",
+      "spottedOn": "2026-12-11"
     },
     {
-      "id": "glorietta-christmas-tree-meme",
-      "title": "Glorietta's giant Christmas tree sparks a playful online trend",
-      "category": "Social media",
-      "summary": "A post claiming credit for the mall's towering tree snowballed into a meme, with shoppers jokingly taking credit too, before the engineer who signed off on its structural plans spoke up.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/11/27/gloriettas-engineer-boyfriend-christmas-tree-takes-over-social-media",
-      "spottedOn": "2026-11-27"
+      "id": "cavite-bus-terminal-pitx",
+      "title": "New Cavite bus terminal opens to ease PITX crowds",
+      "category": "Lifestyle",
+      "summary": "A new bus terminal in Cavite has opened to take some of the load off the busy Paranaque Integrated Terminal Exchange.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2356463/new-cavite-bus-terminal-opens-to-ease-congestion-at-pitx",
+      "spottedOn": "2026-12-12"
     },
     {
-      "id": "pbb-nbi-complaint-online-posts",
-      "title": "Pinoy Big Brother takes malicious online posts to the NBI",
-      "category": "Entertainment",
-      "summary": "The reality show filed a complaint with the National Bureau of Investigation over harmful posts circulating online, a move that has fans discussing online accountability.",
-      "sourceName": "GMA Entertainment",
-      "sourceUrl": "https://www.gmanetwork.com/entertainment/showbiznews/pinoy-big-brother-files-complaint-with-nbi-over-malicious-posts-online/141896",
-      "spottedOn": "2026-12-05"
-    },
-    {
-      "id": "will-ashley-paborito-mv",
-      "title": "Will Ashley releases the music video for Paborito",
-      "category": "Music",
-      "summary": "The Kapuso actor and singer dropped the official video for his song Paborito, giving fans a new clip to share during the holiday season.",
-      "sourceName": "GMA Entertainment",
-      "sourceUrl": "https://www.gmanetwork.com/entertainment/showbiznews/will-ashleys-paborito-official-music-video-is-out-now/141898",
-      "spottedOn": "2026-12-05"
+      "id": "seafarers-id-ten-years",
+      "title": "Seafarers' identity documents now valid for 10 years",
+      "category": "News",
+      "summary": "The Seafarer's Identity Document will now stay valid for 10 years, a longer period for the many Filipinos working at sea.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2356383/seafarers-identity-document-extended-to-10-years",
+      "spottedOn": "2026-12-11"
     }
   ]
 }
