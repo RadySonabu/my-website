@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { Project } from "../lib/projects";
@@ -120,8 +121,18 @@ export default function ProjectCarousel({ projects }: { projects: Project[] }) {
                 : "0 8px 24px 0 rgba(0,0,0,0.4)",
             }}
           >
-            <div className="relative flex h-32 shrink-0 items-center justify-center bg-gradient-to-br from-white/10 to-white/[0.02] text-lg font-semibold text-muted">
-              {initials(project.title)}
+            <div className="relative flex h-32 shrink-0 items-center justify-center overflow-hidden bg-gradient-to-br from-white/10 to-white/[0.02] text-lg font-semibold text-muted">
+              {project.image ? (
+                <Image
+                  src={project.image}
+                  alt=""
+                  fill
+                  unoptimized
+                  className="object-cover"
+                />
+              ) : (
+                initials(project.title)
+              )}
             </div>
 
             <div className="flex flex-1 flex-col gap-2.5 p-4 pb-5">
