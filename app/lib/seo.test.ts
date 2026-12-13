@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildSitemapEntries } from "./seo";
+import { buildSitemapEntries, SITE_URL } from "./seo";
 
 describe("buildSitemapEntries", () => {
   it("returns the static routes when there are no projects", () => {
@@ -25,5 +25,12 @@ describe("buildSitemapEntries", () => {
       { url: "https://example.com/" },
       { url: "https://example.com/projects/my-project" },
     ]);
+  });
+});
+
+describe("SITE_URL", () => {
+  it("is the www.ubanox.com address with no trailing slash", () => {
+    expect(SITE_URL).toBe("https://www.ubanox.com");
+    expect(buildSitemapEntries(SITE_URL, [])).toEqual([{ url: "https://www.ubanox.com/" }]);
   });
 });
