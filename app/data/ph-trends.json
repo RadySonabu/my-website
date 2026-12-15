@@ -1,11 +1,38 @@
 {
-  "updatedAt": "2026-12-15T05:38:00+08:00",
+  "updatedAt": "2026-12-15T08:32:00+08:00",
   "trends": [
+    {
+      "id": "senate-vp-impeachment-vote-dec-17",
+      "title": "Senate set to vote on VP Sara Duterte impeachment case on Dec. 17",
+      "category": "News",
+      "summary": "The impeachment court moved Thursday's vote on conviction or acquittal to 1 p.m., after final arguments on Wednesday afternoon. Senator-judges will vote alphabetically, each with 15 minutes to explain, and Metro Manila police are on full alert.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/",
+      "spottedOn": "2026-12-10"
+    },
+    {
+      "id": "uaap-finals-up-game-one",
+      "title": "UP takes Game 1 of the UAAP men's basketball finals over FEU",
+      "category": "Sports",
+      "summary": "The Fighting Maroons won 89-85 at the Mall of Asia Arena for their first win over FEU this season, and are one victory away from the Season 89 title with Game 2 set for Wednesday.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://sports.inquirer.net/711187/uaap-finals-up-beats-feu-for-first-time-this-season",
+      "spottedOn": "2026-12-14"
+    },
+    {
+      "id": "pump-price-rollback-dec-15",
+      "title": "Big diesel and kerosene price cuts take effect Tuesday",
+      "category": "News",
+      "summary": "Seaoil announced cuts effective 6 a.m. on Dec. 15: P4 per liter for diesel, P4.30 for kerosene and 40 centavos for gasoline. The rollback follows increases the week before, and other oil firms had yet to announce their own adjustments.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/money/companies/1012554/pump-price-rollback-set-tuesday-dec-15-2026-diesel-kerosene-down-by-p4-liter/story/",
+      "spottedOn": "2026-12-14"
+    },
     {
       "id": "bicam-approves-2027-budget",
       "title": "Bicam approves the P7.2-trillion national budget for 2027",
       "category": "News",
-      "summary": "Senate and House negotiators settled their differences on next year's spending plan. Both chambers are expected to ratify it this week, with the President's signature targeted before Jan. 1, 2027.",
+      "summary": "Senate and House negotiators settled their differences on next year's spending plan, including a P284.49-billion health budget. Both chambers are expected to ratify it this week, with the President's signature targeted before Jan. 1, 2027.",
       "sourceName": "Inquirer",
       "sourceUrl": "https://newsinfo.inquirer.net/2357619/bicam-approves-p7-2-t-budget-for-2027",
       "spottedOn": "2026-12-15"
@@ -20,6 +47,15 @@
       "spottedOn": "2026-12-14"
     },
     {
+      "id": "amir-hiraya-manawari-ost",
+      "title": "TJ Monterde and KZ Tandingan sing the theme for MMFF film Amir",
+      "category": "Music",
+      "summary": "The couple's song Hiraya Manawari debuted with the full trailer of Amir, a GMA Pictures fantasy drama drawn from Maranao mythology, directed by Zig Dulay and starring Dennis Trillo and Glaiza De Castro.",
+      "sourceName": "GMA Network",
+      "sourceUrl": "https://www.gmanetwork.com/entertainment/showbiznews/tj-monterde-kz-tandingan-bring-magic-to-amir-via-hiraya-manawari-ost/142184",
+      "spottedOn": "2026-12-13"
+    },
+    {
       "id": "nlex-tnt-governors-cup-finals",
       "title": "NLEX and TNT open the first all-MVP group PBA Finals this week",
       "category": "Sports",
@@ -27,24 +63,6 @@
       "sourceName": "Daily Tribune",
       "sourceUrl": "https://tribune.net.ph/2026/12/14/brother-vs-brother-mvp-teams-nlex-tnt-dispute-governors-cup-crown",
       "spottedOn": "2026-12-15"
-    },
-    {
-      "id": "uaap-finals-up-game-one",
-      "title": "UP takes Game 1 of the UAAP men's basketball finals over FEU",
-      "category": "Sports",
-      "summary": "The Fighting Maroons won 89-85 at the Mall of Asia Arena for their first win over FEU this season, and are one victory away from the Season 89 title with Game 2 set for Wednesday.",
-      "sourceName": "Inquirer",
-      "sourceUrl": "https://sports.inquirer.net/711187/uaap-finals-up-beats-feu-for-first-time-this-season",
-      "spottedOn": "2026-12-14"
-    },
-    {
-      "id": "barmm-cm-link-free-internet",
-      "title": "BARMM launches CM-LINK project for free public internet",
-      "category": "Tech",
-      "summary": "The Bangsamoro ICT office plans 1,010 communication towers and 750 free public Wi-Fi access points, focused on remote and underserved communities across the region.",
-      "sourceName": "Inquirer",
-      "sourceUrl": "https://newsinfo.inquirer.net/2357531/barmm-launches-connectivity-project-to-provide-free-internet",
-      "spottedOn": "2026-12-14"
     },
     {
       "id": "simbang-gabi-starts-dec-16",
@@ -56,24 +74,6 @@
       "spottedOn": "2026-11-13"
     },
     {
-      "id": "ph-baseball-east-asia-cup-six-peat",
-      "title": "Philippines wins sixth straight East Asia Baseball Cup",
-      "category": "Sports",
-      "summary": "The national team edged Hong Kong 11-10 in 10 innings at Rizal Memorial Baseball Stadium to finish the tournament unbeaten at 6-0.",
-      "sourceName": "Inquirer",
-      "sourceUrl": "https://sports.inquirer.net/711231/ph-survives-hong-kong-in-thriller-to-complete-east-asia-cup-six-peat",
-      "spottedOn": "2026-12-14"
-    },
-    {
-      "id": "kanlaon-ashfall-negros",
-      "title": "Kanlaon eruptions send ashfall over parts of Negros",
-      "category": "News",
-      "summary": "Two moderately explosive eruptions early on Dec. 13 sent plumes 3,000 meters high and dusted areas including La Carlota City, Bago City and Pontevedra. Phivolcs kept the volcano at Alert Level 2.",
-      "sourceName": "Inquirer",
-      "sourceUrl": "https://newsinfo.inquirer.net/2357131/ashfall-from-kanlaon-blasts-blankets-4-negros-areas",
-      "spottedOn": "2026-12-14"
-    },
-    {
       "id": "dotr-free-train-rides-christmas",
       "title": "Free MRT and LRT rides continue through Christmas Day",
       "category": "Lifestyle",
@@ -83,22 +83,31 @@
       "spottedOn": "2026-12-12"
     },
     {
-      "id": "mmff-2026-eight-entries",
-      "title": "Eight films lined up for the MMFF opening on Christmas Day",
-      "category": "Entertainment",
-      "summary": "The 52nd Metro Manila Film Festival runs in cinemas nationwide from Dec. 25 to Jan. 7, with entries including Amir, A Perfect Marriage, Haunted Carnival and The Greatest Showdown.",
-      "sourceName": "PhilstarLife",
-      "sourceUrl": "https://philstarlife.com/geeky/510325-here-is-the-complete-list-of-films-competing-in-mmff-2026",
-      "spottedOn": "2026-10-13"
+      "id": "barmm-cm-link-free-internet",
+      "title": "BARMM launches CM-LINK project for free public internet",
+      "category": "Tech",
+      "summary": "The Bangsamoro ICT office plans 1,010 communication towers and 750 free public Wi-Fi access points, focused on remote and underserved communities across the region.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2357531/barmm-launches-connectivity-project-to-provide-free-internet",
+      "spottedOn": "2026-12-14"
     },
     {
-      "id": "dict-laptops-occidental-mindoro",
-      "title": "DICT receives 70 laptops for digital skills training in Mindoro",
-      "category": "Tech",
-      "summary": "Go Digital Philippines donated the laptops to the DICT for four barangays in Occidental Mindoro, supporting local digital skills training.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/12/10/dict-receives-70-laptops-for-underserved-mindoro-communities",
-      "spottedOn": "2026-12-10"
+      "id": "boyce-avenue-valentines-tour-2027",
+      "title": "Boyce Avenue announces four-city Valentine's tour of the Philippines",
+      "category": "Music",
+      "summary": "The acoustic band plays Cagayan de Oro, Davao, Araneta Coliseum in Manila on Feb. 14, and Cebu in February 2027, joined by OPM acts Angela Ken, Over October and Mariah Deborah.",
+      "sourceName": "GMA Network",
+      "sourceUrl": "https://www.gmanetwork.com/entertainment/showbiznews/boyce-avenue-gears-up-for-valentines-tour-2027-in-phheres-what-fans-can-expect/142236/",
+      "spottedOn": "2026-12-14"
+    },
+    {
+      "id": "fpj-22nd-death-anniversary",
+      "title": "Family and fans honor Fernando Poe Jr. on his 22nd death anniversary",
+      "category": "Entertainment",
+      "summary": "A Mass was held at FPJ's grave at Manila North Cemetery, with fans traveling from as far as Mindanao, while his family organized a medical mission at FPJ Studio in Quezon City.",
+      "sourceName": "GMA Network",
+      "sourceUrl": "https://www.gmanetwork.com/entertainment/showbiznews/fernando-poe-jrs-family-fans-pay-tribute-to-da-king-on-22nd-death-anniversary/142234/",
+      "spottedOn": "2026-12-14"
     }
   ]
 }
