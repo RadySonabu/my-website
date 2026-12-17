@@ -1,113 +1,104 @@
 {
-  "updatedAt": "2026-12-16T08:11:59+08:00",
+  "updatedAt": "2026-12-17T08:34:00+08:00",
   "trends": [
     {
-      "id": "senate-vp-impeachment-vote-dec-17",
-      "title": "Senate impeachment court hears closing arguments before Dec. 17 vote",
+      "id": "senate-votes-vp-impeachment-today",
+      "title": "Senate votes today on the impeachment case against VP Sara Duterte",
       "category": "News",
-      "summary": "Final arguments in the case against VP Sara Duterte are set for Wednesday afternoon, with the vote on conviction or acquittal moved to 1 p.m. Thursday. Senator-judges will vote alphabetically, each with 15 minutes to explain.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/",
-      "spottedOn": "2026-12-10"
-    },
-    {
-      "id": "uaap-finals-up-game-one",
-      "title": "UP one win from the UAAP men's basketball title as Game 2 tips off",
-      "category": "Sports",
-      "summary": "The Fighting Maroons beat FEU 89-85 in Game 1 at the Mall of Asia Arena, their first win over the Tamaraws this season. Game 2 of the Season 89 finals is set for Wednesday.",
-      "sourceName": "Inquirer",
-      "sourceUrl": "https://sports.inquirer.net/711187/uaap-finals-up-beats-feu-for-first-time-this-season",
-      "spottedOn": "2026-12-14"
-    },
-    {
-      "id": "simbang-gabi-starts-dec-16",
-      "title": "Simbang Gabi season begins today, Dec. 16",
-      "category": "Lifestyle",
-      "summary": "The nine-day series of Christmas novena Masses runs from Dec. 16 to 24. In the Archdiocese of Manila, evening Masses may start from 6 p.m. and the last dawn Mass may begin at 5:30 a.m.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/topstories/metro/1009340/manila-archbishop-advincula-issues-guidelines-for-simbang-gabi-2026/story",
-      "spottedOn": "2026-11-13"
-    },
-    {
-      "id": "bicam-approves-2027-budget",
-      "title": "Bicam approves the P7.2-trillion national budget for 2027",
-      "category": "News",
-      "summary": "Senate and House negotiators settled their differences on next year's spending plan, including a P284.49-billion health budget. Both chambers are expected to ratify it this week, with the President's signature targeted before Jan. 1, 2027.",
-      "sourceName": "Inquirer",
-      "sourceUrl": "https://newsinfo.inquirer.net/2357619/bicam-approves-p7-2-t-budget-for-2027",
-      "spottedOn": "2026-12-15"
-    },
-    {
-      "id": "marcos-npc-free-press",
-      "title": "Marcos stresses a free and fair press at National Press Club oath-taking",
-      "category": "News",
-      "summary": "Swearing in new National Press Club officers led by president Minauer Navarro at Malacanang, the President said journalists are no longer the only sources of information online, and that experience sets reporters apart from vloggers.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/16/2577170/marcos-highlights-importance-free-fair-press",
+      "summary": "The case was submitted for voting on Dec. 16 after 51 trial days. Senator-judges vote at 1 p.m. on Thursday, Dec. 17, each with up to 15 minutes to explain. Only Article 2 of the original four articles remains.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/16/this-is-it-sara-duterte-impeachment-case-submitted-for-voting-senate-to-deliver-verdict",
       "spottedOn": "2026-12-16"
     },
     {
-      "id": "nlex-tnt-governors-cup-finals",
-      "title": "NLEX and TNT open the PBA Governors' Cup Finals on Wednesday",
+      "id": "banking-apps-payday-outage",
+      "title": "Banking apps and GCash hit by disruptions on pre-Christmas payday",
+      "category": "Tech",
+      "summary": "At least five banks and GCash reported app or transfer problems on Dec. 15, a payday for many workers. BDO said service was back by 8 p.m., while BPI cited high transaction volumes.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/business/2026/12/16/2577214/banking-apps-gcash-hit-disruptions-last-payday-christmas",
+      "spottedOn": "2026-12-16"
+    },
+    {
+      "id": "uaap-finals-feu-forces-game-three",
+      "title": "FEU edges UP 79-76 to force a Game 3 in the UAAP finals",
       "category": "Sports",
-      "summary": "Defending champion TNT chases a third straight Governors' Cup title against first-time finalist NLEX, which swept TNT in the group stage. The best-of-seven series starts Wednesday at Philsports Arena.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/12/14/brother-vs-brother-mvp-teams-nlex-tnt-dispute-governors-cup-crown",
-      "spottedOn": "2026-12-14"
+      "summary": "Janrey Pasaol scored 31 points and rookie Elias Gish hit a late go-ahead three as the Tamaraws tied the Season 89 men's basketball finals at one win apiece at the Smart Araneta Coliseum.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://sports.inquirer.net/711660/uaap-finals-feu-survives-up-to-force-title-decider",
+      "spottedOn": "2026-12-16"
     },
     {
-      "id": "mel-tiangco-retires-gma",
-      "title": "Veteran anchor Mel Tiangco announces retirement from GMA Network",
-      "category": "Entertainment",
-      "summary": "The 24 Oras anchor, with GMA since 1996, will end her service on Dec. 31. She became the first Filipina solo news anchor in 1999 and is closely tied to Magpakailanman and the GMA Kapuso Foundation.",
-      "sourceName": "GMA Network",
-      "sourceUrl": "https://www.gmanetwork.com/entertainment/showbiznews/mel-tiangco-retires-from-gma-network-after-four-decades-in-broadcast-journalism/142246/",
-      "spottedOn": "2026-12-14"
+      "id": "nlex-wins-pba-finals-game-one",
+      "title": "NLEX holds off TNT to win Game 1 of the PBA Governors' Cup Finals",
+      "category": "Sports",
+      "summary": "NLEX led by 23 at halftime and won 97-86 at Philsports Arena. Deonte Burton had 21 points and 19 rebounds, while Rondae Hollis-Jefferson scored 45 for TNT.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1012874/pba-nlex-weathers-tnt-comeback-to-take-series-opener/story/",
+      "spottedOn": "2026-12-16"
     },
     {
-      "id": "amir-hiraya-manawari-ost",
-      "title": "TJ Monterde and KZ Tandingan sing the theme for MMFF film Amir",
+      "id": "google-year-in-search-2026-ph",
+      "title": "Alex Eala and Gemini lead Google's 2026 search trends in the Philippines",
+      "category": "Social media",
+      "summary": "Gemini topped the overall trending list for a second year, Alex Eala led female personalities, and local songs took eight of the 10 music spots, led by Na Para Bang by Mariah Deborah.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/10/alex-eala-jeo-ong-top-2026-google-search-trends-in-ph",
+      "spottedOn": "2026-12-10"
+    },
+    {
+      "id": "ust-paskuhan-2026-concert",
+      "title": "IV of Spades and more OPM acts set for UST Paskuhan concert on Dec. 18",
       "category": "Music",
-      "summary": "The couple's song Hiraya Manawari debuted with the full trailer of Amir, a GMA Pictures fantasy drama drawn from Maranao mythology, directed by Zig Dulay and starring Dennis Trillo and Glaiza De Castro.",
-      "sourceName": "GMA Network",
-      "sourceUrl": "https://www.gmanetwork.com/entertainment/showbiznews/tj-monterde-kz-tandingan-bring-magic-to-amir-via-hiraya-manawari-ost/142184",
+      "summary": "The Grand UST Paskuhan Concert at the Espana campus features Xonara, UDD, Janine Berdin, The Juans, Silent Sanctuary, Itchyworms and IV of Spades as part of the university's Christmas celebration.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/content/1012814/iv-of-spades-janine-berdin-xonara-more-opm-stars-to-perform-in-ust-paskuhan-2026/story/",
+      "spottedOn": "2026-12-16"
+    },
+    {
+      "id": "jose-mari-chan-christmas-concert",
+      "title": "At 81, Jose Mari Chan sells out two nights of Christmas shows",
+      "category": "Music",
+      "summary": "A Christmas With the OPM Icons drew full houses at Newport Performing Arts Theater, with guests including Regine Velasquez-Alcasid, Martin Nievera and Jed Madela.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/16/2577025/81-jose-mari-chan-remains-top-concert-draw",
+      "spottedOn": "2026-12-16"
+    },
+    {
+      "id": "greatest-showdown-mmff-entry",
+      "title": "Vice Ganda and Vic Sotto face off in MMFF entry The Greatest Showdown",
+      "category": "Entertainment",
+      "summary": "Directed by Jun Robles Lana, the comedy casts the two as rival neighbors who buy the same scam property, with JM Ibarra and Fyang Smith in support. It opens in cinemas on Dec. 25.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/13/2576457/jmfyang-sharing-screen-comedy-giants-vice-ganda-and-vic-sotto",
       "spottedOn": "2026-12-13"
     },
     {
-      "id": "spotify-wrapped-2026-ph",
-      "title": "Arthur Nery is the most streamed Filipino artist on Spotify in 2026",
-      "category": "Music",
-      "summary": "Spotify Wrapped 2026 ranks Taylor Swift as the top artist in the Philippines for a fifth year, with Arthur Nery the highest-placed OPM act. Filterkarma holds the top two local tracks.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/1011509/taylor-swift-is-spotify-s-most-streamed-artist-in-the-philippines-in-2026/story/",
-      "spottedOn": "2026-12-03"
-    },
-    {
-      "id": "barmm-cm-link-free-internet",
-      "title": "BARMM launches CM-LINK project for free public internet",
+      "id": "dict-secretary-de-claro-confirmed",
+      "title": "Commission on Appointments confirms DICT Secretary Robert de Claro",
       "category": "Tech",
-      "summary": "The Bangsamoro ICT office plans 1,010 communication towers and 750 free public Wi-Fi access points, focused on remote and underserved communities across the region.",
-      "sourceName": "Inquirer",
-      "sourceUrl": "https://newsinfo.inquirer.net/2357531/barmm-launches-connectivity-project-to-provide-free-internet",
-      "spottedOn": "2026-12-14"
+      "summary": "The CA confirmed the ad interim appointment of the information and communications technology chief on Dec. 15, with senators raising the department's role against online scams.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/16/2577186/ca-confirms-appointment-dict-chief",
+      "spottedOn": "2026-12-16"
     },
     {
-      "id": "dotr-free-train-rides-christmas",
-      "title": "Free MRT and LRT rides continue through Christmas Day",
+      "id": "naia-grab-holiday-shuttle",
+      "title": "Free holiday shuttle from NAIA Terminal 3 runs until Dec. 21",
       "category": "Lifestyle",
-      "summary": "DOTr is opening LRT-1, LRT-2 and MRT-3 for free from Dec. 14 to 25, with a different group riding free each day and all commuters riding free on Christmas Day.",
-      "sourceName": "Inquirer",
-      "sourceUrl": "https://newsinfo.inquirer.net/2356427/dotr-offers-12-days-of-christmas-free-train-rides-from-dec-14-to-25",
-      "spottedOn": "2026-12-12"
+      "summary": "Grab's free shuttle, now in its third year, takes arriving travelers from Terminal 3 to One Ayala and, for the first time, PITX, daily from 4 p.m. to 1 a.m. with no booking needed.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/16/grab-jollibee-welcome-homebound-filipinos",
+      "spottedOn": "2026-12-16"
     },
     {
-      "id": "pump-price-rollback-dec-15",
-      "title": "Big diesel and kerosene price cuts take effect Tuesday",
-      "category": "News",
-      "summary": "Seaoil announced cuts effective 6 a.m. on Dec. 15: P4 per liter for diesel, P4.30 for kerosene and 40 centavos for gasoline. The rollback follows increases the week before, and other oil firms had yet to announce their own adjustments.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/money/companies/1012554/pump-price-rollback-set-tuesday-dec-15-2026-diesel-kerosene-down-by-p4-liter/story/",
-      "spottedOn": "2026-12-14"
+      "id": "iam-next-idolfest-january",
+      "title": "BGYO, Maki and AHOF to headline IAM NEXT IdolFest in January",
+      "category": "Music",
+      "summary": "The concert is set for Jan. 16 at the Smart Araneta Coliseum, pairing P-pop group BGYO and singer Maki with K-pop group AHOF, which counts Filipino member JL. Ticket details are still to come.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/16/bgyo-maki-and-ahof-to-headline-iam-next-idolfest",
+      "spottedOn": "2026-12-16"
     }
   ]
 }
