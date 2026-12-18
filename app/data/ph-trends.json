@@ -1,85 +1,76 @@
 {
-  "updatedAt": "2026-12-17T08:34:00+08:00",
+  "updatedAt": "2026-12-18T08:47:00+08:00",
   "trends": [
     {
-      "id": "senate-votes-vp-impeachment-today",
-      "title": "Senate votes today on the impeachment case against VP Sara Duterte",
+      "id": "senate-convicts-vp-sara-duterte",
+      "title": "Senate impeachment court convicts VP Sara Duterte on Article II",
       "category": "News",
-      "summary": "The case was submitted for voting on Dec. 16 after 51 trial days. Senator-judges vote at 1 p.m. on Thursday, Dec. 17, each with up to 15 minutes to explain. Only Article 2 of the original four articles remains.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/16/this-is-it-sara-duterte-impeachment-case-submitted-for-voting-senate-to-deliver-verdict",
-      "spottedOn": "2026-12-16"
+      "summary": "Fifteen of 20 eligible senator-judges voted guilty on Dec. 17, with four for acquittal and one abstention. The verdict removes her from office and bars her from future public posts, making her the first Philippine vice president convicted through impeachment.",
+      "sourceName": "Cebu Daily News",
+      "sourceUrl": "https://cebudailynews.inquirer.net/795187/sara-duterte-convicted-15-senator-judges-vote-guilty-in-impeachment-trial",
+      "spottedOn": "2026-12-17"
     },
     {
-      "id": "banking-apps-payday-outage",
-      "title": "Banking apps and GCash hit by disruptions on pre-Christmas payday",
-      "category": "Tech",
-      "summary": "At least five banks and GCash reported app or transfer problems on Dec. 15, a payday for many workers. BDO said service was back by 8 p.m., while BPI cited high transaction volumes.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/business/2026/12/16/2577214/banking-apps-gcash-hit-disruptions-last-payday-christmas",
-      "spottedOn": "2026-12-16"
-    },
-    {
-      "id": "uaap-finals-feu-forces-game-three",
-      "title": "FEU edges UP 79-76 to force a Game 3 in the UAAP finals",
+      "id": "uaap-finals-game-three-saturday",
+      "title": "UP and FEU meet in a winner-take-all UAAP Game 3 on Saturday",
       "category": "Sports",
-      "summary": "Janrey Pasaol scored 31 points and rookie Elias Gish hit a late go-ahead three as the Tamaraws tied the Season 89 men's basketball finals at one win apiece at the Smart Araneta Coliseum.",
+      "summary": "After FEU's 79-76 Game 2 win tied the Season 89 men's basketball finals at 1-1, the title decider is set for Saturday, Dec. 19, at 4 p.m. at the Smart Araneta Coliseum.",
+      "sourceName": "Tiebreaker Times",
+      "sourceUrl": "https://tiebreakertimes.com.ph/tbt/feu-refuses-to-fold-as-rookies-cabonilas-gish-force-uaap-mens-basketball-winner-take-all/392896",
+      "spottedOn": "2026-12-16"
+    },
+    {
+      "id": "mmff-parade-of-stars-dec-19",
+      "title": "MMFF Parade of the Stars rolls through Mandaluyong and San Juan on Dec. 19",
+      "category": "Entertainment",
+      "summary": "Floats for the eight official entries will travel about 11.2 km from San Francisco Street to the Pinaglabanan Shrine starting at noon, with a free music fest after. The MMDA advises motorists to avoid the route. The films open on Dec. 25.",
       "sourceName": "Inquirer",
-      "sourceUrl": "https://sports.inquirer.net/711660/uaap-finals-feu-survives-up-to-force-title-decider",
-      "spottedOn": "2026-12-16"
+      "sourceUrl": "https://entertainment.inquirer.net/694377/what-you-should-know-about-the-2026-mmff-parade-of-stars-in-mandaluyong-san-juan",
+      "spottedOn": "2026-12-17"
     },
     {
-      "id": "nlex-wins-pba-finals-game-one",
-      "title": "NLEX holds off TNT to win Game 1 of the PBA Governors' Cup Finals",
+      "id": "bsp-dict-probe-bank-app-disruptions",
+      "title": "BSP and DICT look into widespread bank and e-wallet disruptions",
+      "category": "Tech",
+      "summary": "BPI said it saw a sudden traffic spike well above a normal payday on Tuesday afternoon. The cause is still being studied, and the BSP told institutions to promptly inform customers about other ways to access their funds.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/business/2026/12/17/2577286/unusual-traffic-surge-hits-banks-e-wallets",
+      "spottedOn": "2026-12-17"
+    },
+    {
+      "id": "pba-finals-game-two-tonight",
+      "title": "NLEX goes for a 2-0 lead over TNT in the PBA Governors' Cup Finals",
       "category": "Sports",
-      "summary": "NLEX led by 23 at halftime and won 97-86 at Philsports Arena. Deonte Burton had 21 points and 19 rebounds, while Rondae Hollis-Jefferson scored 45 for TNT.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1012874/pba-nlex-weathers-tnt-comeback-to-take-series-opener/story/",
-      "spottedOn": "2026-12-16"
+      "summary": "Fresh from a 97-86 Game 1 win, the Finals newcomers face TNT again on Friday, Dec. 18, at 7 p.m. at the Smart Araneta Coliseum. Rondae Hollis-Jefferson scored 45 for TNT in the opener.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/17/finals-newcomer-nlex-guns-for-2-0-lead-over-tnt",
+      "spottedOn": "2026-12-17"
     },
     {
-      "id": "google-year-in-search-2026-ph",
-      "title": "Alex Eala and Gemini lead Google's 2026 search trends in the Philippines",
+      "id": "octa-facebook-comments-impeachment",
+      "title": "OCTA: most Facebook comments that took a side leaned toward conviction",
       "category": "Social media",
-      "summary": "Gemini topped the overall trending list for a second year, Alex Eala led female personalities, and local songs took eight of the 10 music spots, led by Na Para Bang by Mariah Deborah.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/10/alex-eala-jeo-ong-top-2026-google-search-trends-in-ph",
-      "spottedOn": "2026-12-10"
+      "summary": "OCTA analyzed 72,471 comments on national news pages from Dec. 2 to 4. Of those taking a side, 67.6% leaned toward conviction. OCTA noted that social media listening is not a survey.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/12/2576384/more-online-comments-favor-sara-dutertes-conviction-acquittal-octa",
+      "spottedOn": "2026-12-12"
+    },
+    {
+      "id": "netflix-paskong-pinoy-anthology",
+      "title": "Barbie Forteza and Enchong Dee star in Netflix anthology Paskong Pinoy",
+      "category": "Entertainment",
+      "summary": "Billed as Netflix's first Filipino anthology series, the holiday show pairs the two as office rivals in one episode. Both shared that working on Christmas Day can still be a blessing.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/17/2577445/barbie-forteza-enchong-dee-show-bright-side-working-christmas-day",
+      "spottedOn": "2026-12-17"
     },
     {
       "id": "ust-paskuhan-2026-concert",
-      "title": "IV of Spades and more OPM acts set for UST Paskuhan concert on Dec. 18",
+      "title": "IV of Spades and more OPM acts play the UST Paskuhan concert tonight",
       "category": "Music",
-      "summary": "The Grand UST Paskuhan Concert at the Espana campus features Xonara, UDD, Janine Berdin, The Juans, Silent Sanctuary, Itchyworms and IV of Spades as part of the university's Christmas celebration.",
+      "summary": "The Grand UST Paskuhan Concert at the Espana campus on Dec. 18 features Xonara, UDD, Janine Berdin, The Juans, Silent Sanctuary, Itchyworms and IV of Spades as part of the university's Christmas celebration.",
       "sourceName": "GMA News",
       "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/content/1012814/iv-of-spades-janine-berdin-xonara-more-opm-stars-to-perform-in-ust-paskuhan-2026/story/",
-      "spottedOn": "2026-12-16"
-    },
-    {
-      "id": "jose-mari-chan-christmas-concert",
-      "title": "At 81, Jose Mari Chan sells out two nights of Christmas shows",
-      "category": "Music",
-      "summary": "A Christmas With the OPM Icons drew full houses at Newport Performing Arts Theater, with guests including Regine Velasquez-Alcasid, Martin Nievera and Jed Madela.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/16/2577025/81-jose-mari-chan-remains-top-concert-draw",
-      "spottedOn": "2026-12-16"
-    },
-    {
-      "id": "greatest-showdown-mmff-entry",
-      "title": "Vice Ganda and Vic Sotto face off in MMFF entry The Greatest Showdown",
-      "category": "Entertainment",
-      "summary": "Directed by Jun Robles Lana, the comedy casts the two as rival neighbors who buy the same scam property, with JM Ibarra and Fyang Smith in support. It opens in cinemas on Dec. 25.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/13/2576457/jmfyang-sharing-screen-comedy-giants-vice-ganda-and-vic-sotto",
-      "spottedOn": "2026-12-13"
-    },
-    {
-      "id": "dict-secretary-de-claro-confirmed",
-      "title": "Commission on Appointments confirms DICT Secretary Robert de Claro",
-      "category": "Tech",
-      "summary": "The CA confirmed the ad interim appointment of the information and communications technology chief on Dec. 15, with senators raising the department's role against online scams.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/16/2577186/ca-confirms-appointment-dict-chief",
       "spottedOn": "2026-12-16"
     },
     {
@@ -92,13 +83,13 @@
       "spottedOn": "2026-12-16"
     },
     {
-      "id": "iam-next-idolfest-january",
-      "title": "BGYO, Maki and AHOF to headline IAM NEXT IdolFest in January",
+      "id": "cozy-cove-fest-baguio-2027",
+      "title": "Dionela and Maki to headline The Cozy Cove Fest in Baguio on Jan. 30",
       "category": "Music",
-      "summary": "The concert is set for Jan. 16 at the Smart Araneta Coliseum, pairing P-pop group BGYO and singer Maki with K-pop group AHOF, which counts Filipino member JL. Ticket details are still to come.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/12/16/bgyo-maki-and-ahof-to-headline-iam-next-idolfest",
-      "spottedOn": "2026-12-16"
+      "summary": "The second edition of the Baguio music festival is set for Camp John Hay Open Grounds, with Mariah Deborah, The Ridleys, Angela Ken, Arthur Miguel and Shean also on the lineup. Tickets are sold through Ticketmelon.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/music/2026/12/04/2573690/cozy-cove-fest-brings-opm-stars-baguio-january",
+      "spottedOn": "2026-12-04"
     }
   ]
 }
