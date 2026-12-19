@@ -1,95 +1,104 @@
 {
-  "updatedAt": "2026-12-18T08:47:00+08:00",
+  "updatedAt": "2026-12-19T08:54:00+08:00",
   "trends": [
     {
-      "id": "senate-convicts-vp-sara-duterte",
-      "title": "Senate impeachment court convicts VP Sara Duterte on Article II",
+      "id": "uaap-finals-game-three-today",
+      "title": "UP and FEU play a winner-take-all UAAP Finals Game 3 today",
+      "category": "Sports",
+      "summary": "With the Season 89 men's basketball finals tied 1-1, the title decider tips off Saturday, Dec. 19, at 4 p.m. at the Smart Araneta Coliseum. FEU is chasing its first crown since 2015, while UP is after its fifth championship.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/18/maroons-tamaraws-tangle-in-winner-take-all-uaap-showdown",
+      "spottedOn": "2026-12-18"
+    },
+    {
+      "id": "marcos-to-name-new-vice-president",
+      "title": "Marcos to nominate a new vice president after Sara Duterte's conviction",
       "category": "News",
-      "summary": "Fifteen of 20 eligible senator-judges voted guilty on Dec. 17, with four for acquittal and one abstention. The verdict removes her from office and bars her from future public posts, making her the first Philippine vice president convicted through impeachment.",
-      "sourceName": "Cebu Daily News",
-      "sourceUrl": "https://cebudailynews.inquirer.net/795187/sara-duterte-convicted-15-senator-judges-vote-guilty-in-impeachment-trial",
+      "summary": "After the Senate impeachment court voted 15 to convict on Dec. 17, removing Duterte and barring her from public office, the President said he will pick a nominee from among members of Congress, subject to confirmation by both Houses.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/",
       "spottedOn": "2026-12-17"
     },
     {
-      "id": "uaap-finals-game-three-saturday",
-      "title": "UP and FEU meet in a winner-take-all UAAP Game 3 on Saturday",
+      "id": "nlex-takes-2-0-pba-finals-lead",
+      "title": "NLEX rallies past TNT for a 2-0 lead in the PBA Governors' Cup Finals",
       "category": "Sports",
-      "summary": "After FEU's 79-76 Game 2 win tied the Season 89 men's basketball finals at 1-1, the title decider is set for Saturday, Dec. 19, at 4 p.m. at the Smart Araneta Coliseum.",
-      "sourceName": "Tiebreaker Times",
-      "sourceUrl": "https://tiebreakertimes.com.ph/tbt/feu-refuses-to-fold-as-rookies-cabonilas-gish-force-uaap-mens-basketball-winner-take-all/392896",
-      "spottedOn": "2026-12-16"
+      "summary": "NLEX came back from as many as 16 points down to win Game 2, 98-95, on Friday at the Smart Araneta Coliseum. Deonte Burton had 38 points, including the team's last eight, plus 13 rebounds.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1013097/pba-nlex-completes-comeback-vs-tnt-to-take-2-0-finals-lead/story/",
+      "spottedOn": "2026-12-18"
     },
     {
-      "id": "mmff-parade-of-stars-dec-19",
-      "title": "MMFF Parade of the Stars rolls through Mandaluyong and San Juan on Dec. 19",
+      "id": "mmff-parade-of-stars-today",
+      "title": "MMFF Parade of the Stars rolls through Mandaluyong and San Juan today",
       "category": "Entertainment",
-      "summary": "Floats for the eight official entries will travel about 11.2 km from San Francisco Street to the Pinaglabanan Shrine starting at noon, with a free music fest after. The MMDA advises motorists to avoid the route. The films open on Dec. 25.",
+      "summary": "Floats for the eight official entries travel about 11.2 km from San Francisco Street to the Pinaglabanan Shrine starting at noon, followed by a free music fest. Motorists are advised to avoid the route. The films open on Dec. 25.",
       "sourceName": "Inquirer",
       "sourceUrl": "https://entertainment.inquirer.net/694377/what-you-should-know-about-the-2026-mmff-parade-of-stars-in-mandaluyong-san-juan",
       "spottedOn": "2026-12-17"
     },
     {
-      "id": "bsp-dict-probe-bank-app-disruptions",
-      "title": "BSP and DICT look into widespread bank and e-wallet disruptions",
+      "id": "bsp-hikes-rate-to-5-75-percent",
+      "title": "BSP raises its key rate to 5.75%, its fifth straight hike this year",
+      "category": "News",
+      "summary": "The Monetary Board added 0.25 percentage point to the policy rate as inflation eased to 7.4% in November. The central bank expects inflation to average 5.9% this year and slow to 5.2% in 2027.",
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://business.inquirer.net/626987/bsp-caps-2026-with-fresh-rate-hike-to-5-75",
+      "spottedOn": "2026-12-18"
+    },
+    {
+      "id": "bsp-banks-payday-outages",
+      "title": "BSP works with banks after payday online banking disruptions",
       "category": "Tech",
-      "summary": "BPI said it saw a sudden traffic spike well above a normal payday on Tuesday afternoon. The cause is still being studied, and the BSP told institutions to promptly inform customers about other ways to access their funds.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/business/2026/12/17/2577286/unusual-traffic-surge-hits-banks-e-wallets",
-      "spottedOn": "2026-12-17"
-    },
-    {
-      "id": "pba-finals-game-two-tonight",
-      "title": "NLEX goes for a 2-0 lead over TNT in the PBA Governors' Cup Finals",
-      "category": "Sports",
-      "summary": "Fresh from a 97-86 Game 1 win, the Finals newcomers face TNT again on Friday, Dec. 18, at 7 p.m. at the Smart Araneta Coliseum. Rondae Hollis-Jefferson scored 45 for TNT in the opener.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/17/finals-newcomer-nlex-guns-for-2-0-lead-over-tnt",
-      "spottedOn": "2026-12-17"
-    },
-    {
-      "id": "octa-facebook-comments-impeachment",
-      "title": "OCTA: most Facebook comments that took a side leaned toward conviction",
-      "category": "Social media",
-      "summary": "OCTA analyzed 72,471 comments on national news pages from Dec. 2 to 4. Of those taking a side, 67.6% leaned toward conviction. OCTA noted that social media listening is not a survey.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/12/2576384/more-online-comments-favor-sara-dutertes-conviction-acquittal-octa",
-      "spottedOn": "2026-12-12"
-    },
-    {
-      "id": "netflix-paskong-pinoy-anthology",
-      "title": "Barbie Forteza and Enchong Dee star in Netflix anthology Paskong Pinoy",
-      "category": "Entertainment",
-      "summary": "Billed as Netflix's first Filipino anthology series, the holiday show pairs the two as office rivals in one episode. Both shared that working on Christmas Day can still be a blessing.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/17/2577445/barbie-forteza-enchong-dee-show-bright-side-working-christmas-day",
-      "spottedOn": "2026-12-17"
-    },
-    {
-      "id": "ust-paskuhan-2026-concert",
-      "title": "IV of Spades and more OPM acts play the UST Paskuhan concert tonight",
-      "category": "Music",
-      "summary": "The Grand UST Paskuhan Concert at the Espana campus on Dec. 18 features Xonara, UDD, Janine Berdin, The Juans, Silent Sanctuary, Itchyworms and IV of Spades as part of the university's Christmas celebration.",
+      "summary": "Several lenders, including BPI and BDO, reported app and online outages on Dec. 15. The BSP said some services have been restored and reminded banks to tell customers about alternative ways to reach their funds.",
       "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/content/1012814/iv-of-spades-janine-berdin-xonara-more-opm-stars-to-perform-in-ust-paskuhan-2026/story/",
-      "spottedOn": "2026-12-16"
+      "sourceUrl": "https://www.gmanetwork.com/news/money/companies/1012966/bsp-coordinating-with-banks-over-payday-online-banking-disruptions/story/",
+      "spottedOn": "2026-12-17"
     },
     {
-      "id": "naia-grab-holiday-shuttle",
-      "title": "Free holiday shuttle from NAIA Terminal 3 runs until Dec. 21",
-      "category": "Lifestyle",
-      "summary": "Grab's free shuttle, now in its third year, takes arriving travelers from Terminal 3 to One Ayala and, for the first time, PITX, daily from 4 p.m. to 1 a.m. with no booking needed.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/12/16/grab-jollibee-welcome-homebound-filipinos",
-      "spottedOn": "2026-12-16"
-    },
-    {
-      "id": "cozy-cove-fest-baguio-2027",
-      "title": "Dionela and Maki to headline The Cozy Cove Fest in Baguio on Jan. 30",
+      "id": "ust-paskuhan-2026-crowd",
+      "title": "Thousands of Thomasians fill the UST Open Field for Paskuhan 2026",
       "category": "Music",
-      "summary": "The second edition of the Baguio music festival is set for Camp John Hay Open Grounds, with Mariah Deborah, The Ridleys, Angela Ken, Arthur Miguel and Shean also on the lineup. Tickets are sold through Ticketmelon.",
+      "summary": "The Grand Paskuhan Concert featured OPM acts such as IV of Spades, Itchyworms, Silent Sanctuary, The Juans, Janine Berdin, UDD and Xonara, capped by a pyro-musical display at 9 p.m.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/1013096/thousands-of-thomasians-gather-for-ust-paskuhan-2026/story/",
+      "spottedOn": "2026-12-18"
+    },
+    {
+      "id": "adie-himig-ng-tadhana-concert",
+      "title": "Adie stages his first solo concert, Himig ng Tadhana",
+      "category": "Music",
+      "summary": "The singer behind the chart-topping Paraluman, who had long passed on concert and TV offers, headlined the New Frontier Theater on Dec. 18.",
       "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/music/2026/12/04/2573690/cozy-cove-fest-brings-opm-stars-baguio-january",
-      "spottedOn": "2026-12-04"
+      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/18/2577571/romantic-adie-concert-last",
+      "spottedOn": "2026-12-18"
+    },
+    {
+      "id": "impeachment-teams-joint-holiday-party",
+      "title": "Impeachment prosecutors and defense lawyers plan a joint holiday party",
+      "category": "Social media",
+      "summary": "Private prosecutor Lorna Kapunan said both sides of the Senate trial plan a pay-your-own-way Christmas get-together, a post that drew thousands of likes on X.",
+      "sourceName": "Interaksyon",
+      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/18/323749/prosecutors-defense-team-joint-holiday-party",
+      "spottedOn": "2026-12-18"
+    },
+    {
+      "id": "payroll-scam-warning-13th-month",
+      "title": "Workers warned of HR and payroll scams ahead of 13th-month pay",
+      "category": "Tech",
+      "summary": "Microsoft cautioned that scammers pose as HR, payroll staff or colleagues to divert pay. Victims of money or data scams can call the national anti-scam hotline at 1326.",
+      "sourceName": "Interaksyon",
+      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/15/323476/workers-warned-against-hr-payroll-scams-ahead-of-13th-month-pay/",
+      "spottedOn": "2026-12-15"
+    },
+    {
+      "id": "filipino-world-bartending-champion",
+      "title": "World Bartending Champion Roniel Lopez looks back on his title run",
+      "category": "Lifestyle",
+      "summary": "The TGI Fridays Philippines bartender, who won the 2026 world championship in Florida in October, shared how early-morning training sessions most days of the week prepared him for the competition.",
+      "sourceName": "Interaksyon",
+      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/16/323564/filipino-bartender-journey-world-title",
+      "spottedOn": "2026-12-16"
     }
   ]
 }
