@@ -1,50 +1,77 @@
 {
-  "updatedAt": "2026-12-19T08:54:00+08:00",
+  "updatedAt": "2026-12-20T09:05:00+08:00",
   "trends": [
     {
-      "id": "uaap-finals-game-three-today",
-      "title": "UP and FEU play a winner-take-all UAAP Finals Game 3 today",
+      "id": "up-wins-uaap-season-89-title",
+      "title": "UP edges FEU in Game 3 to win the UAAP Season 89 men's basketball title",
       "category": "Sports",
-      "summary": "With the Season 89 men's basketball finals tied 1-1, the title decider tips off Saturday, Dec. 19, at 4 p.m. at the Smart Araneta Coliseum. FEU is chasing its first crown since 2015, while UP is after its fifth championship.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/18/maroons-tamaraws-tangle-in-winner-take-all-uaap-showdown",
-      "spottedOn": "2026-12-18"
+      "summary": "The Fighting Maroons won the decider 77-74 at the Smart Araneta Coliseum on Saturday. Dikachi Ududo was named Finals MVP with 13 points and 10 rebounds. It is UP's fifth title overall and its third in the last six seasons.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1013160/in-photos-up-wins-uaap-season-89-men-s-basketball-tournament/story/",
+      "spottedOn": "2026-12-19"
     },
     {
-      "id": "marcos-to-name-new-vice-president",
-      "title": "Marcos to nominate a new vice president after Sara Duterte's conviction",
+      "id": "marcos-to-name-vp-in-coming-days",
+      "title": "Marcos says he will name a new vice president in the coming days",
       "category": "News",
-      "summary": "After the Senate impeachment court voted 15 to convict on Dec. 17, removing Duterte and barring her from public office, the President said he will pick a nominee from among members of Congress, subject to confirmation by both Houses.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/",
-      "spottedOn": "2026-12-17"
-    },
-    {
-      "id": "nlex-takes-2-0-pba-finals-lead",
-      "title": "NLEX rallies past TNT for a 2-0 lead in the PBA Governors' Cup Finals",
-      "category": "Sports",
-      "summary": "NLEX came back from as many as 16 points down to win Game 2, 98-95, on Friday at the Smart Araneta Coliseum. Deonte Burton had 38 points, including the team's last eight, plus 13 rebounds.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1013097/pba-nlex-completes-comeback-vs-tnt-to-take-2-0-finals-lead/story/",
+      "summary": "With the post vacant after Sara Duterte's conviction, the President said his nominee will come from Congress and needs majority confirmation from both chambers voting separately. Several senators and the House Speaker have been floated as possible picks.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/18/2577585/who-will-replace-sara-marcos-names-vp-in-coming-days",
       "spottedOn": "2026-12-18"
     },
     {
-      "id": "mmff-parade-of-stars-today",
-      "title": "MMFF Parade of the Stars rolls through Mandaluyong and San Juan today",
+      "id": "mmff-2026-parade-of-stars-held",
+      "title": "MMFF 2026 Parade of Stars rolls through Mandaluyong and San Juan",
       "category": "Entertainment",
-      "summary": "Floats for the eight official entries travel about 11.2 km from San Francisco Street to the Pinaglabanan Shrine starting at noon, followed by a free music fest. Motorists are advised to avoid the route. The films open on Dec. 25.",
+      "summary": "Floats for the festival's entries traveled about 11.2 km from Mandaluyong City Hall to the Pinaglabanan Shrine on Saturday despite light rain. The films open in cinemas nationwide on Dec. 25, with the awards night set for Dec. 27.",
       "sourceName": "Inquirer",
-      "sourceUrl": "https://entertainment.inquirer.net/694377/what-you-should-know-about-the-2026-mmff-parade-of-stars-in-mandaluyong-san-juan",
-      "spottedOn": "2026-12-17"
+      "sourceUrl": "https://entertainment.inquirer.net/694845/mmff-2026-parade-of-stars-wraps-up-movie-magic-in-san-juan-city",
+      "spottedOn": "2026-12-19"
     },
     {
-      "id": "bsp-hikes-rate-to-5-75-percent",
-      "title": "BSP raises its key rate to 5.75%, its fifth straight hike this year",
-      "category": "News",
-      "summary": "The Monetary Board added 0.25 percentage point to the policy rate as inflation eased to 7.4% in November. The central bank expects inflation to average 5.9% this year and slow to 5.2% in 2027.",
+      "id": "nlex-one-win-from-pba-title",
+      "title": "NLEX one win from the PBA Governors' Cup crown after a 2-0 Finals lead",
+      "category": "Sports",
+      "summary": "NLEX beat sister team TNT 98-95 in Game 2 behind 38 points from import Deonte Burton. Game 3 is set for Sunday at the Smart Araneta Coliseum.",
       "sourceName": "Inquirer",
-      "sourceUrl": "https://business.inquirer.net/626987/bsp-caps-2026-with-fresh-rate-hike-to-5-75",
+      "sourceUrl": "https://sports.inquirer.net/712022/pba-finals-burton-delivers-again-as-nlex-stuns-tnt-for-2-0-lead",
       "spottedOn": "2026-12-18"
+    },
+    {
+      "id": "christmas-rush-at-naia",
+      "title": "Christmas travel rush fills NAIA terminals six days before Christmas",
+      "category": "Lifestyle",
+      "summary": "Crowds of travelers and well-wishers packed NAIA Terminal 3 on Saturday. A PAL flight to Guam was grounded after two tires went flat on the taxiway, with passengers rebooked. Heavier crowds are expected on Dec. 23 to 25.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013171/emotional-farewells-joyful-reunions-mark-istmas-rush-at-naia/story/",
+      "spottedOn": "2026-12-20"
+    },
+    {
+      "id": "fact-check-viral-crying-photo",
+      "title": "Fact check: viral photo of Sara Duterte crying is from February",
+      "category": "Social media",
+      "summary": "A photo shared online as her reaction to the Dec. 17 verdict was actually taken at a February 2026 event in Davao City, where she became emotional during a speech. Philstar rated the claim false.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/18/2577685/fact-check-viral-sara-duterte-crying-photo-february-not-impeachment-vote",
+      "spottedOn": "2026-12-18"
+    },
+    {
+      "id": "atheart-katelyn-signs-with-viva",
+      "title": "AtHeart's Katelyn, the only Filipina in the K-pop group, signs with Viva",
+      "category": "Music",
+      "summary": "Viva Records and Viva Artists Agency partnered with Korea's Titan Content to launch Katelyn's solo career in the Philippines. The singer, daughter of actress Kate Gomez, has been based in South Korea for nearly three years.",
+      "sourceName": "Pilipino Star Ngayon",
+      "sourceUrl": "https://www.philstar.com/pilipino-star-ngayon/showbiz/2026/12/20/2578035/kaisa-isang-pinay-sa-k-pop-girl-group-pumirma-na-sa-viva",
+      "spottedOn": "2026-12-20"
+    },
+    {
+      "id": "grand-pilipinas-experience-thailand",
+      "title": "Grand Pilipinas Experience brings Filipino films and artists to Bangkok",
+      "category": "Entertainment",
+      "summary": "The Thailand edition, held with the Philippine Embassy in Bangkok, featured a screening of Sisikat Si Sikat, the launch of a Thailand-based Filipino artist roster, and the announcement of new film projects.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/19/grand-pilipinas-experience-brings-filipino-star-power-to-thailand",
+      "spottedOn": "2026-12-19"
     },
     {
       "id": "bsp-banks-payday-outages",
@@ -63,42 +90,6 @@
       "sourceName": "GMA News",
       "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/1013096/thousands-of-thomasians-gather-for-ust-paskuhan-2026/story/",
       "spottedOn": "2026-12-18"
-    },
-    {
-      "id": "adie-himig-ng-tadhana-concert",
-      "title": "Adie stages his first solo concert, Himig ng Tadhana",
-      "category": "Music",
-      "summary": "The singer behind the chart-topping Paraluman, who had long passed on concert and TV offers, headlined the New Frontier Theater on Dec. 18.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/18/2577571/romantic-adie-concert-last",
-      "spottedOn": "2026-12-18"
-    },
-    {
-      "id": "impeachment-teams-joint-holiday-party",
-      "title": "Impeachment prosecutors and defense lawyers plan a joint holiday party",
-      "category": "Social media",
-      "summary": "Private prosecutor Lorna Kapunan said both sides of the Senate trial plan a pay-your-own-way Christmas get-together, a post that drew thousands of likes on X.",
-      "sourceName": "Interaksyon",
-      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/18/323749/prosecutors-defense-team-joint-holiday-party",
-      "spottedOn": "2026-12-18"
-    },
-    {
-      "id": "payroll-scam-warning-13th-month",
-      "title": "Workers warned of HR and payroll scams ahead of 13th-month pay",
-      "category": "Tech",
-      "summary": "Microsoft cautioned that scammers pose as HR, payroll staff or colleagues to divert pay. Victims of money or data scams can call the national anti-scam hotline at 1326.",
-      "sourceName": "Interaksyon",
-      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/15/323476/workers-warned-against-hr-payroll-scams-ahead-of-13th-month-pay/",
-      "spottedOn": "2026-12-15"
-    },
-    {
-      "id": "filipino-world-bartending-champion",
-      "title": "World Bartending Champion Roniel Lopez looks back on his title run",
-      "category": "Lifestyle",
-      "summary": "The TGI Fridays Philippines bartender, who won the 2026 world championship in Florida in October, shared how early-morning training sessions most days of the week prepared him for the competition.",
-      "sourceName": "Interaksyon",
-      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/16/323564/filipino-bartender-journey-world-title",
-      "spottedOn": "2026-12-16"
     }
   ]
 }
