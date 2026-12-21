@@ -1,23 +1,59 @@
 {
-  "updatedAt": "2026-12-20T09:05:00+08:00",
+  "updatedAt": "2026-12-21T08:16:00+08:00",
   "trends": [
     {
-      "id": "up-wins-uaap-season-89-title",
-      "title": "UP edges FEU in Game 3 to win the UAAP Season 89 men's basketball title",
-      "category": "Sports",
-      "summary": "The Fighting Maroons won the decider 77-74 at the Smart Araneta Coliseum on Saturday. Dikachi Ududo was named Finals MVP with 13 points and 10 rebounds. It is UP's fifth title overall and its third in the last six seasons.",
+      "id": "marcos-to-name-new-vp-dec-21",
+      "title": "Marcos set to announce his pick for vice president on Monday, Dec. 21",
+      "category": "News",
+      "summary": "Palace sources say the President will name his choice to fill the vacant post on Dec. 21. The vacancy follows the Senate impeachment court's Dec. 17 conviction of Sara Duterte, in which 15 senator-judges voted to convict.",
       "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1013160/in-photos-up-wins-uaap-season-89-men-s-basketball-tournament/story/",
-      "spottedOn": "2026-12-19"
+      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013219/marcos-to-announce-new-vice-president-on-dec-21/story/",
+      "spottedOn": "2026-12-20"
     },
     {
-      "id": "marcos-to-name-vp-in-coming-days",
-      "title": "Marcos says he will name a new vice president in the coming days",
+      "id": "tnt-routs-nlex-in-game-3",
+      "title": "TNT routs NLEX in Game 3 to trim the PBA Governors' Cup Finals gap to 2-1",
+      "category": "Sports",
+      "summary": "The defending champions won 110-88 at the Smart Araneta Coliseum, led by Rondae Hollis-Jefferson's 29 points. NLEX import Deonte Burton left in the third period with a left knee injury. Game 4 is on Wednesday at 7 p.m.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/20/tnt-blasts-nlex-cuts-series-deficit",
+      "spottedOn": "2026-12-20"
+    },
+    {
+      "id": "pitx-tops-200000-daily-passengers",
+      "title": "PITX passes 200,000 passengers a day as the Christmas exodus builds",
+      "category": "Lifestyle",
+      "summary": "The Paranaque terminal logged 200,470 passengers on Dec. 19 and 202,249 on Dec. 20, with queues for some trips, especially to Mindoro. Management expects traffic to keep rising ahead of Christmas.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013246/pitx-records-over-200-000-daily-passengers-as-istmas-nears/story/",
+      "spottedOn": "2026-12-21"
+    },
+    {
+      "id": "pope-leo-greets-filipinos-simbang-gabi",
+      "title": "Pope Leo XIV greets Filipinos in Italy as Simbang Gabi is held at St. Peter's",
+      "category": "Lifestyle",
+      "summary": "After the Sunday Angelus, the Pope greeted the Filipino community in Rome and across Italy, tied to the yearly Simbang Gabi Mass at St. Peter's Basilica, where Cardinal Tagle urged the faithful to make time for prayer before Christmas.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/1013242/pope-leo-xiv-extends-greetings-to-filipinos-in-italy-after-angelus-prayer/story/",
+      "spottedOn": "2026-12-21"
+    },
+    {
+      "id": "three-weather-systems-rains-luzon",
+      "title": "Shear line, amihan and easterlies bring clouds and rain across the country",
       "category": "News",
-      "summary": "With the post vacant after Sara Duterte's conviction, the President said his nominee will come from Congress and needs majority confirmation from both chambers voting separately. Several senators and the House Speaker have been floated as possible picks.",
+      "summary": "PAGASA said the shear line affects eastern Northern Luzon, the northeast monsoon the rest of Northern Luzon, and the easterlies the rest of the country. No low pressure area was being monitored early Monday.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/weather/content/1013243/3-weather-systems-to-bring-cloudy-skies-rains-over-n-luzon-the-rest-of-ph/story/",
+      "spottedOn": "2026-12-21"
+    },
+    {
+      "id": "maymay-entrata-beautiful-ruins-ep",
+      "title": "Maymay Entrata drops six-track EP Beautiful Ruins",
+      "category": "Music",
+      "summary": "The new EP centers on healing and self-rediscovery, with tracks including Brighter, Ruins and Sinta. Fellow actress-singer Jillian Ward also staged her first solo concert at the New Frontier Theater earlier this month.",
       "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/18/2577585/who-will-replace-sara-marcos-names-vp-in-coming-days",
-      "spottedOn": "2026-12-18"
+      "sourceUrl": "https://www.philstar.com/entertainment/music/2026/12/20/2578077/screen-sirens-maymay-entratas-new-ep-jillian-ward-stages-solo-show",
+      "spottedOn": "2026-12-20"
     },
     {
       "id": "mmff-2026-parade-of-stars-held",
@@ -29,30 +65,21 @@
       "spottedOn": "2026-12-19"
     },
     {
-      "id": "nlex-one-win-from-pba-title",
-      "title": "NLEX one win from the PBA Governors' Cup crown after a 2-0 Finals lead",
+      "id": "up-wins-uaap-season-89-title",
+      "title": "UP edges FEU in Game 3 to win the UAAP Season 89 men's basketball title",
       "category": "Sports",
-      "summary": "NLEX beat sister team TNT 98-95 in Game 2 behind 38 points from import Deonte Burton. Game 3 is set for Sunday at the Smart Araneta Coliseum.",
-      "sourceName": "Inquirer",
-      "sourceUrl": "https://sports.inquirer.net/712022/pba-finals-burton-delivers-again-as-nlex-stuns-tnt-for-2-0-lead",
-      "spottedOn": "2026-12-18"
-    },
-    {
-      "id": "christmas-rush-at-naia",
-      "title": "Christmas travel rush fills NAIA terminals six days before Christmas",
-      "category": "Lifestyle",
-      "summary": "Crowds of travelers and well-wishers packed NAIA Terminal 3 on Saturday. A PAL flight to Guam was grounded after two tires went flat on the taxiway, with passengers rebooked. Heavier crowds are expected on Dec. 23 to 25.",
+      "summary": "The Fighting Maroons won the decider 77-74 at the Smart Araneta Coliseum on Saturday. Dikachi Ududo was named Finals MVP with 13 points and 10 rebounds. It is UP's fifth title overall and its third in the last six seasons.",
       "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013171/emotional-farewells-joyful-reunions-mark-istmas-rush-at-naia/story/",
-      "spottedOn": "2026-12-20"
+      "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1013160/in-photos-up-wins-uaap-season-89-men-s-basketball-tournament/story/",
+      "spottedOn": "2026-12-19"
     },
     {
-      "id": "fact-check-viral-crying-photo",
-      "title": "Fact check: viral photo of Sara Duterte crying is from February",
-      "category": "Social media",
-      "summary": "A photo shared online as her reaction to the Dec. 17 verdict was actually taken at a February 2026 event in Davao City, where she became emotional during a speech. Philstar rated the claim false.",
+      "id": "adie-himig-ng-tadhana-concert",
+      "title": "Adie headlines his first solo concert, Himig ng Tadhana",
+      "category": "Music",
+      "summary": "The OPM singer behind the hits Paraluman and Mahika, his duet with Janine Berdin, took the New Frontier Theater stage on Dec. 18. He was signed by OC Records after sending a demo recorded on a borrowed guitar.",
       "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/18/2577685/fact-check-viral-sara-duterte-crying-photo-february-not-impeachment-vote",
+      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/18/2577571/romantic-adie-concert-last",
       "spottedOn": "2026-12-18"
     },
     {
@@ -65,13 +92,13 @@
       "spottedOn": "2026-12-20"
     },
     {
-      "id": "grand-pilipinas-experience-thailand",
-      "title": "Grand Pilipinas Experience brings Filipino films and artists to Bangkok",
-      "category": "Entertainment",
-      "summary": "The Thailand edition, held with the Philippine Embassy in Bangkok, featured a screening of Sisikat Si Sikat, the launch of a Thailand-based Filipino artist roster, and the announcement of new film projects.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/12/19/grand-pilipinas-experience-brings-filipino-star-power-to-thailand",
-      "spottedOn": "2026-12-19"
+      "id": "fact-check-viral-crying-photo",
+      "title": "Fact check: viral photo of Sara Duterte crying is from February",
+      "category": "Social media",
+      "summary": "A photo shared online as her reaction to the Dec. 17 verdict was actually taken at a February 2026 event in Davao City, where she became emotional during a speech. Philstar rated the claim false.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/18/2577685/fact-check-viral-sara-duterte-crying-photo-february-not-impeachment-vote",
+      "spottedOn": "2026-12-18"
     },
     {
       "id": "bsp-banks-payday-outages",
@@ -81,15 +108,6 @@
       "sourceName": "GMA News",
       "sourceUrl": "https://www.gmanetwork.com/news/money/companies/1012966/bsp-coordinating-with-banks-over-payday-online-banking-disruptions/story/",
       "spottedOn": "2026-12-17"
-    },
-    {
-      "id": "ust-paskuhan-2026-crowd",
-      "title": "Thousands of Thomasians fill the UST Open Field for Paskuhan 2026",
-      "category": "Music",
-      "summary": "The Grand Paskuhan Concert featured OPM acts such as IV of Spades, Itchyworms, Silent Sanctuary, The Juans, Janine Berdin, UDD and Xonara, capped by a pyro-musical display at 9 p.m.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/1013096/thousands-of-thomasians-gather-for-ust-paskuhan-2026/story/",
-      "spottedOn": "2026-12-18"
     }
   ]
 }
