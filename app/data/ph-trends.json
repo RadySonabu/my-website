@@ -1,112 +1,94 @@
 {
-  "updatedAt": "2026-12-21T08:16:00+08:00",
+  "updatedAt": "2026-12-22T08:57:00+08:00",
   "trends": [
     {
-      "id": "marcos-to-name-new-vp-dec-21",
-      "title": "Marcos set to announce his pick for vice president on Monday, Dec. 21",
+      "id": "marcos-nominates-sotto-as-vp",
+      "title": "Marcos nominates Sen. Tito Sotto as the next vice president",
       "category": "News",
-      "summary": "Palace sources say the President will name his choice to fill the vacant post on Dec. 21. The vacancy follows the Senate impeachment court's Dec. 17 conviction of Sara Duterte, in which 15 senator-judges voted to convict.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013219/marcos-to-announce-new-vice-president-on-dec-21/story/",
-      "spottedOn": "2026-12-20"
-    },
-    {
-      "id": "tnt-routs-nlex-in-game-3",
-      "title": "TNT routs NLEX in Game 3 to trim the PBA Governors' Cup Finals gap to 2-1",
-      "category": "Sports",
-      "summary": "The defending champions won 110-88 at the Smart Araneta Coliseum, led by Rondae Hollis-Jefferson's 29 points. NLEX import Deonte Burton left in the third period with a left knee injury. Game 4 is on Wednesday at 7 p.m.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/12/20/tnt-blasts-nlex-cuts-series-deficit",
-      "spottedOn": "2026-12-20"
-    },
-    {
-      "id": "pitx-tops-200000-daily-passengers",
-      "title": "PITX passes 200,000 passengers a day as the Christmas exodus builds",
-      "category": "Lifestyle",
-      "summary": "The Paranaque terminal logged 200,470 passengers on Dec. 19 and 202,249 on Dec. 20, with queues for some trips, especially to Mindoro. Management expects traffic to keep rising ahead of Christmas.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013246/pitx-records-over-200-000-daily-passengers-as-istmas-nears/story/",
-      "spottedOn": "2026-12-21"
-    },
-    {
-      "id": "pope-leo-greets-filipinos-simbang-gabi",
-      "title": "Pope Leo XIV greets Filipinos in Italy as Simbang Gabi is held at St. Peter's",
-      "category": "Lifestyle",
-      "summary": "After the Sunday Angelus, the Pope greeted the Filipino community in Rome and across Italy, tied to the yearly Simbang Gabi Mass at St. Peter's Basilica, where Cardinal Tagle urged the faithful to make time for prayer before Christmas.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/1013242/pope-leo-xiv-extends-greetings-to-filipinos-in-italy-after-angelus-prayer/story/",
-      "spottedOn": "2026-12-21"
-    },
-    {
-      "id": "three-weather-systems-rains-luzon",
-      "title": "Shear line, amihan and easterlies bring clouds and rain across the country",
-      "category": "News",
-      "summary": "PAGASA said the shear line affects eastern Northern Luzon, the northeast monsoon the rest of Northern Luzon, and the easterlies the rest of the country. No low pressure area was being monitored early Monday.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/weather/content/1013243/3-weather-systems-to-bring-cloudy-skies-rains-over-n-luzon-the-rest-of-ph/story/",
-      "spottedOn": "2026-12-21"
-    },
-    {
-      "id": "maymay-entrata-beautiful-ruins-ep",
-      "title": "Maymay Entrata drops six-track EP Beautiful Ruins",
-      "category": "Music",
-      "summary": "The new EP centers on healing and self-rediscovery, with tracks including Brighter, Ruins and Sinta. Fellow actress-singer Jillian Ward also staged her first solo concert at the New Frontier Theater earlier this month.",
+      "summary": "The President signed the nomination on Dec. 21, four days after Sara Duterte was removed from office. Sotto, a senator since 1992, needs a majority of both the Senate and the House voting separately, and would serve the rest of the term ending June 30, 2028.",
       "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/entertainment/music/2026/12/20/2578077/screen-sirens-maymay-entratas-new-ep-jillian-ward-stages-solo-show",
-      "spottedOn": "2026-12-20"
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/21/2578254/tito-sotto-named-vice-president",
+      "spottedOn": "2026-12-21"
     },
     {
-      "id": "mmff-2026-parade-of-stars-held",
-      "title": "MMFF 2026 Parade of Stars rolls through Mandaluyong and San Juan",
+      "id": "naia-expects-3-16m-holiday-passengers",
+      "title": "NAIA expects 3.16 million passengers over the Christmas holidays",
+      "category": "Lifestyle",
+      "summary": "Operator NNIC projects more than 166,000 passengers a day until Jan. 5, 2027, with Jan. 3 the busiest day at about 181,000. Terminal 3 is set to handle roughly 54 percent of the traffic.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/business/2026/12/22/2578312/naia-braces-316-million-passengers-christmas",
+      "spottedOn": "2026-12-22"
+    },
+    {
+      "id": "mtrcb-rates-mmff-2026-entries",
+      "title": "MTRCB rates the eight MMFF 2026 entries ahead of the Christmas Day opening",
       "category": "Entertainment",
-      "summary": "Floats for the festival's entries traveled about 11.2 km from Mandaluyong City Hall to the Pinaglabanan Shrine on Saturday despite light rain. The films open in cinemas nationwide on Dec. 25, with the awards night set for Dec. 27.",
-      "sourceName": "Inquirer",
-      "sourceUrl": "https://entertainment.inquirer.net/694845/mmff-2026-parade-of-stars-wraps-up-movie-magic-in-san-juan-city",
-      "spottedOn": "2026-12-19"
-    },
-    {
-      "id": "up-wins-uaap-season-89-title",
-      "title": "UP edges FEU in Game 3 to win the UAAP Season 89 men's basketball title",
-      "category": "Sports",
-      "summary": "The Fighting Maroons won the decider 77-74 at the Smart Araneta Coliseum on Saturday. Dikachi Ududo was named Finals MVP with 13 points and 10 rebounds. It is UP's fifth title overall and its third in the last six seasons.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1013160/in-photos-up-wins-uaap-season-89-men-s-basketball-tournament/story/",
-      "spottedOn": "2026-12-19"
-    },
-    {
-      "id": "adie-himig-ng-tadhana-concert",
-      "title": "Adie headlines his first solo concert, Himig ng Tadhana",
-      "category": "Music",
-      "summary": "The OPM singer behind the hits Paraluman and Mahika, his duet with Janine Berdin, took the New Frontier Theater stage on Dec. 18. He was signed by OC Records after sending a demo recorded on a borrowed guitar.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/18/2577571/romantic-adie-concert-last",
-      "spottedOn": "2026-12-18"
-    },
-    {
-      "id": "atheart-katelyn-signs-with-viva",
-      "title": "AtHeart's Katelyn, the only Filipina in the K-pop group, signs with Viva",
-      "category": "Music",
-      "summary": "Viva Records and Viva Artists Agency partnered with Korea's Titan Content to launch Katelyn's solo career in the Philippines. The singer, daughter of actress Kate Gomez, has been based in South Korea for nearly three years.",
+      "summary": "Six films, including 2nd Miracle in Cell No. 7 and The Greatest Showdown, were rated PG. Little Hope got a G rating and the horror film Haunted Carnival an R-13. The festival runs from Dec. 25 to Jan. 7, 2027.",
       "sourceName": "Pilipino Star Ngayon",
-      "sourceUrl": "https://www.philstar.com/pilipino-star-ngayon/showbiz/2026/12/20/2578035/kaisa-isang-pinay-sa-k-pop-girl-group-pumirma-na-sa-viva",
+      "sourceUrl": "https://www.philstar.com/pilipino-star-ngayon/showbiz/2026/12/21/2578228/walong-mmff-entries-binigyan-ng-g-pg-r-13-rating-ng-mtrcb",
+      "spottedOn": "2026-12-21"
+    },
+    {
+      "id": "lawmakers-back-sotto-nomination",
+      "title": "Senators and House leaders voice support for Sotto as vice president",
+      "category": "News",
+      "summary": "Senate President Sherwin Gatchalian, several senators and House Speaker Faustino Dy III welcomed the nomination. If confirmed, Sotto would be the second senator, after Teofisto Guingona Jr. in 2001, to become vice president this way.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/22/2578448/support-pours-tito-vice",
+      "spottedOn": "2026-12-22"
+    },
+    {
+      "id": "nlex-burton-mcl-sprain-pba-finals",
+      "title": "NLEX import Deonte Burton hurt as TNT cuts the PBA Finals gap to 2-1",
+      "category": "Sports",
+      "summary": "Burton, who had averaged 29.5 points in the series, sat out most of the second half of Game 3 with an MCL sprain as TNT won 110-88. Game 4 of the Governors' Cup Finals is on Wednesday at the Smart Araneta Coliseum.",
+      "sourceName": "Inquirer Sports",
+      "sourceUrl": "https://sports.inquirer.net/712366/pba-finals-nlex-worries-mount-over-deonte-burtons-mcl-sprain",
       "spottedOn": "2026-12-20"
     },
     {
-      "id": "fact-check-viral-crying-photo",
-      "title": "Fact check: viral photo of Sara Duterte crying is from February",
-      "category": "Social media",
-      "summary": "A photo shared online as her reaction to the Dec. 17 verdict was actually taken at a February 2026 event in Davao City, where she became emotional during a speech. Philstar rated the claim false.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/18/2577685/fact-check-viral-sara-duterte-crying-photo-february-not-impeachment-vote",
+      "id": "pcg-logs-1-3m-sea-travelers",
+      "title": "Coast Guard counts nearly 1.3 million seaport passengers since Dec. 18",
+      "category": "Lifestyle",
+      "summary": "The PCG logged 1,298,736 passengers nationwide from Dec. 18 to early Dec. 21 under Oplan Biyaheng Ayos: Pasko 2026. Batangas, Cebu and Iloilo ports were among the busiest, and close to six million travelers are expected over the holidays.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/21/pcg-monitors-nearly-13-million-passengers-this-christmas-holiday",
+      "spottedOn": "2026-12-21"
+    },
+    {
+      "id": "avengers-doomsday-record-ph-opening",
+      "title": "Avengers: Doomsday posts the biggest opening day of 2026 in PH cinemas",
+      "category": "Entertainment",
+      "summary": "Marvel said the film also logged the second-biggest opening ever in the Philippines, behind Avengers: Endgame. It opened at No. 1 in every Asia-Pacific market where it was released.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/1013033/avengers-doomsday-scores-biggest-opening-day-of-2026-in-philippine-cinemas/story/",
       "spottedOn": "2026-12-18"
     },
     {
-      "id": "bsp-banks-payday-outages",
-      "title": "BSP works with banks after payday online banking disruptions",
-      "category": "Tech",
-      "summary": "Several lenders, including BPI and BDO, reported app and online outages on Dec. 15. The BSP said some services have been restored and reminded banks to tell customers about alternative ways to reach their funds.",
+      "id": "pnp-afp-keep-operations-during-truce",
+      "title": "PNP and AFP to keep up operations despite the CPP holiday ceasefire",
+      "category": "News",
+      "summary": "The CPP-NPA declared a four-day unilateral ceasefire, but police and military officials said operations will continue through Christmas and New Year, including the campaign against loose firearms.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/nation/2026/12/22/2578374/pnp-afp-continue-operations-amid-cpp-holiday-truce",
+      "spottedOn": "2026-12-22"
+    },
+    {
+      "id": "shear-line-amihan-rains-luzon-dec-22",
+      "title": "Shear line and amihan bring rain to parts of Luzon on Tuesday",
+      "category": "News",
+      "summary": "PAGASA said the shear line brings scattered rain and isolated thunderstorms to Cagayan Valley, the Cordilleras, Aurora, Nueva Ecija and Bulacan, while the northeast monsoon brings rain to Apayao, Batanes and Cagayan.",
       "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/money/companies/1012966/bsp-coordinating-with-banks-over-payday-online-banking-disruptions/story/",
+      "sourceUrl": "https://www.gmanetwork.com/news/weather/content/1013304/pagasa-shear-line-amihan-to-bring-rains-over-parts-of-luzon-on-tuesday/story/",
+      "spottedOn": "2026-12-21"
+    },
+    {
+      "id": "cup-of-joe-billboard-ph-top-artist",
+      "title": "Cup of Joe named Billboard Philippines' No. 1 artist for a second year",
+      "category": "Music",
+      "summary": "Billboard Philippines honored its 2026 Top Artists at its Off The Charts party on Dec. 16, with IV of Spades, Ben&Ben, BINI and SB19 among those recognized. It also announced its first Charts Book, due early next year.",
+      "sourceName": "Billboard Philippines",
+      "sourceUrl": "https://billboardphilippines.com/music/features/billboard-philippines-cheers-to-another-big-year-for-opm-at-the-off-the-charts-party/",
       "spottedOn": "2026-12-17"
     }
   ]
