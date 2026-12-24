@@ -1,86 +1,77 @@
 {
-  "updatedAt": "2026-12-23T08:06:00+08:00",
+  "updatedAt": "2026-12-24T08:29:53+08:00",
   "trends": [
     {
-      "id": "congress-votes-on-sotto-as-vp",
-      "title": "Senate and House set Dec. 23 votes on Sotto's nomination as vice president",
+      "id": "sotto-confirmed-as-vice-president",
+      "title": "Congress confirms Tito Sotto as the Philippines' new vice president",
       "category": "News",
-      "summary": "Both chambers hold plenary sessions on Wednesday to act on Sen. Tito Sotto's nomination. Each house must approve it by a majority vote, voting separately. Senate President Sherwin Gatchalian said at least 11 senators' votes are needed.",
-      "sourceName": "Philippine Daily Inquirer",
-      "sourceUrl": "https://newsinfo.inquirer.net/2361022/senate-eyes-sottos-confirmation-as-vice-president-on-wednesday",
-      "spottedOn": "2026-12-21"
-    },
-    {
-      "id": "christmas-travelers-fill-ports",
-      "title": "Christmas travelers fill ports as the Coast Guard expects 6 million passengers",
-      "category": "Lifestyle",
-      "summary": "Zamboanga City Port has been full since Monday, and Batangas Port logged almost 14,000 passengers by noon. The PPA expects up to 4 million sea travelers from Dec. 23 to Jan. 4, and K9 units and sea marshals have been deployed.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013455/istmas-travelers-fill-ports-amid-tightened-security-measures/story/",
-      "spottedOn": "2026-12-23"
+      "summary": "Both houses approved Sen. Vicente Sotto III as vice president through Senate Resolution 822 and House Resolution 1742. He will serve the rest of the term to June 30, 2028, and was set to take his oath on Dec. 24 before Justice Marvic Leonen.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/24/2578854/congress-confirms-sotto-new-vp",
+      "spottedOn": "2026-12-24"
     },
     {
       "id": "mmff-2026-opens-christmas-day",
-      "title": "MMFF 2026 entries open in cinemas on Christmas Day after the Parade of Stars",
+      "title": "52nd Metro Manila Film Festival entries open in cinemas on Christmas Day",
       "category": "Entertainment",
-      "summary": "The festival's Parade of Stars passed through Mandaluyong and San Juan on Dec. 19, featuring entries such as Amir and Los Salvajes Bravos. All entries screen exclusively in cinemas from Dec. 25, with tickets capped at P299.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/showbiz/chikaminute/1013153/mmff-2026-holds-parade-of-stars-in-mandaluyong-and-san-juan/story/",
-      "spottedOn": "2026-12-19"
+      "summary": "After an 11.2-km Parade of Stars through Mandaluyong and San Juan that drew fans despite the rain, the eight official MMFF entries open in cinemas nationwide on Dec. 25.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/21/mmff-stars-bring-festival-spirit-to-san-juan-music-fest",
+      "spottedOn": "2026-12-21"
     },
     {
-      "id": "tnt-nlex-pba-finals-game-4",
-      "title": "TNT and NLEX meet in Game 4 of the PBA Governors' Cup Finals",
+      "id": "eala-wta-shot-of-the-year",
+      "title": "Alex Eala's winner against Leylah Fernandez named WTA Shot of the Year",
       "category": "Sports",
-      "summary": "Defending champion TNT trails 2-1 in the best-of-seven series after a 110-88 Game 3 win. Game 4 tips off at 7 p.m. Wednesday at the Smart Araneta Coliseum, with Rondae Hollis-Jefferson averaging 36.3 points so far.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/12/22/the-gloves-are-off-2",
-      "spottedOn": "2026-12-23"
-    },
-    {
-      "id": "marcos-christmas-at-malacanang",
-      "title": "President Marcos to spend Christmas at Malacanang",
-      "category": "News",
-      "summary": "Palace press officer Claire Castro said the President will stay in Manila over the holidays. He and his officials are expected to review the 2027 national budget, which Congress is set to transmit this month.",
+      "summary": "The WTA picked Eala's point from her DC Open win over Fernandez as its 2026 Shot of the Year. Now ranked world No. 15, she opens 2027 as third seed at the ASC Classic in Auckland on Jan. 4 to 10.",
       "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/23/2578585/marcos-spend-christmas-malacaang",
+      "sourceUrl": "https://philstar.com/sports/2026/12/23/2578709/eala-dc-open-winner-vs-fernandez-named-wta-shot-year",
       "spottedOn": "2026-12-23"
     },
     {
-      "id": "simbang-gabi-at-st-peters",
-      "title": "Thousands of Filipinos attend Simbang Gabi at St. Peter's Basilica",
+      "id": "christmas-rush-at-transport-hubs",
+      "title": "Christmas rush fills PITX, NAIA and Batangas Port",
       "category": "Lifestyle",
-      "summary": "Cardinal Luis Antonio Tagle gave the homily at the Dec. 20 Mass in Rome. Organizers estimated 7,000 to 8,000 attendees, up from about 2,000 last year, and Pope Leo XIV greeted the Filipino community at the Angelus.",
-      "sourceName": "Vatican News",
-      "sourceUrl": "https://www.vaticannews.va/en/vatican-city/news/2026-12/filipinos-simbang-gabi-saint-peters-basilica-cardinal-tagle-mass.html",
+      "summary": "PITX logged 202,830 passengers on Dec. 22 and over 21,300 more before 6 a.m. on Dec. 23. Bookings to the Visayas and Mindanao reached 97.5 percent, and NAIA Terminal 3 saw long check-in lines as early as 4 a.m.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013469/thousands-troop-to-transport-hubs-for-istmas-break/story/",
+      "spottedOn": "2026-12-23"
+    },
+    {
+      "id": "fitterkarma-tops-billboard-ph-year-end",
+      "title": "Fitterkarma takes the top two spots on Billboard PH's year-end songs chart",
+      "category": "Music",
+      "summary": "Fitterkarma ranked No. 1 and No. 2 on the 2026 year-end Top Philippine Songs chart, released Dec. 20. Cup of Joe topped the Top Artists list, ahead of Arthur Nery and Fitterkarma.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/21/fitterkarma-scores-double-victory-in-billboard-ph-year-end-chart",
+      "spottedOn": "2026-12-21"
+    },
+    {
+      "id": "us-students-sing-filipino-carols",
+      "title": "Videos of US students singing Filipino Christmas carols win over Pinoys online",
+      "category": "Social media",
+      "summary": "Clips of American school students performing the traditional carol Sa May Bahay Ang Aming Bati and the classic Pasko Na Naman spread on Facebook and Reddit after Filipino parents abroad shared them for family back home.",
+      "sourceName": "Interaksyon",
+      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/22/323628/american-students-charm-pinoys-rendition-filipino-christmas-song/",
       "spottedOn": "2026-12-22"
     },
     {
-      "id": "philhealth-2027-budget-debate",
-      "title": "Advocates question PhilHealth funding in the 2027 budget bicam version",
+      "id": "cloudy-christmas-eve-forecast",
+      "title": "PAGASA expects a mostly cloudy Christmas Eve with scattered rains",
       "category": "News",
-      "summary": "The Sin Tax Coalition said the bicameral version sets PhilHealth's 2027 budget at P77.34 billion, down from P94 billion in the Senate version. Sen. JV Ejercito pushed back against budget watchdog groups that criticized his stance.",
+      "summary": "The easterlies will affect most of the country on Christmas Eve, bringing cloudy skies and scattered rains to areas including Bicol, Eastern Visayas and parts of Mindanao. Only Batanes is under the northeast monsoon.",
       "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/23/2578607/jv-decries-scammer-tag-budget-watchdogs",
-      "spottedOn": "2026-12-23"
+      "sourceUrl": "https://www.philstar.com/nation/2026/12/24/2578746/cloudy-christmas-eve-seen",
+      "spottedOn": "2026-12-24"
     },
     {
-      "id": "dict-secretary-de-claro-confirmed",
-      "title": "Commission on Appointments confirms Robert de Claro as DICT secretary",
-      "category": "Tech",
-      "summary": "De Claro said the government runs about 13,000 Starlink installations, or roughly 40,000 access points, and plans pilot connectivity projects in four regions from January 2027. Senators raised duplicated internet projects and online scams.",
-      "sourceName": "NewsBytes.PH",
-      "sourceUrl": "https://newsbytes.ph/2026/12/15/dict-chief-confirmed-as-senators-flag-internet-project-duplication-online-scams/",
-      "spottedOn": "2026-12-15"
-    },
-    {
-      "id": "spotify-wrapped-2026-philippines",
-      "title": "Spotify Wrapped 2026: Arthur Nery leads Filipino artists in PH streams",
-      "category": "Music",
-      "summary": "Arthur Nery ranked fifth overall in the Philippines, the top Filipino act, with Flow G, Skusta Clee and Cup of Joe close behind. Taylor Swift topped the country for a fifth year, and fitterkarma held the two most-streamed songs.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/03/spotify-wrapped-2026-arthur-nery-flow-g-skusta-clee-cup-of-joe-make-waves-as-taylor-swift-rules-ph",
-      "spottedOn": "2026-12-03"
+      "id": "noche-buena-sales-sluggish",
+      "title": "Noche Buena sales stay slow as shoppers buy smaller quantities",
+      "category": "Lifestyle",
+      "summary": "Vendors at San Juan's Agora Market report weak Noche Buena sales, with sliced ham at P240 per kilo. The Department of Agriculture says prices remain within prevailing ranges and supplies are sufficient.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/money/economy/1013167/noche-buena-sales-remain-sluggish-as-shoppers-tighten-budgets/story/",
+      "spottedOn": "2026-12-20"
     }
   ]
 }
