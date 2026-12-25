@@ -1,41 +1,77 @@
 {
-  "updatedAt": "2026-12-24T08:29:53+08:00",
+  "updatedAt": "2026-12-25T08:51:48+08:00",
   "trends": [
     {
-      "id": "sotto-confirmed-as-vice-president",
-      "title": "Congress confirms Tito Sotto as the Philippines' new vice president",
+      "id": "sotto-sworn-in-as-16th-vice-president",
+      "title": "Tito Sotto sworn in as the Philippines' 16th vice president",
       "category": "News",
-      "summary": "Both houses approved Sen. Vicente Sotto III as vice president through Senate Resolution 822 and House Resolution 1742. He will serve the rest of the term to June 30, 2028, and was set to take his oath on Dec. 24 before Justice Marvic Leonen.",
+      "summary": "Vicente Sotto III took his oath before Senior Associate Justice Marvic Leonen on Dec. 24, a day after both houses of Congress confirmed him. He serves the remainder of the term, which ends June 30, 2028.",
       "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/24/2578854/congress-confirms-sotto-new-vp",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/24/2578904/tito-sotto-takes-oath-new-vice-president",
       "spottedOn": "2026-12-24"
     },
     {
       "id": "mmff-2026-opens-christmas-day",
-      "title": "52nd Metro Manila Film Festival entries open in cinemas on Christmas Day",
+      "title": "52nd Metro Manila Film Festival opens in cinemas on Christmas Day",
       "category": "Entertainment",
-      "summary": "After an 11.2-km Parade of Stars through Mandaluyong and San Juan that drew fans despite the rain, the eight official MMFF entries open in cinemas nationwide on Dec. 25.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/21/mmff-stars-bring-festival-spirit-to-san-juan-music-fest",
-      "spottedOn": "2026-12-21"
-    },
-    {
-      "id": "eala-wta-shot-of-the-year",
-      "title": "Alex Eala's winner against Leylah Fernandez named WTA Shot of the Year",
-      "category": "Sports",
-      "summary": "The WTA picked Eala's point from her DC Open win over Fernandez as its 2026 Shot of the Year. Now ranked world No. 15, she opens 2027 as third seed at the ASC Classic in Auckland on Jan. 4 to 10.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://philstar.com/sports/2026/12/23/2578709/eala-dc-open-winner-vs-fernandez-named-wta-shot-year",
-      "spottedOn": "2026-12-23"
-    },
-    {
-      "id": "christmas-rush-at-transport-hubs",
-      "title": "Christmas rush fills PITX, NAIA and Batangas Port",
-      "category": "Lifestyle",
-      "summary": "PITX logged 202,830 passengers on Dec. 22 and over 21,300 more before 6 a.m. on Dec. 23. Bookings to the Visayas and Mindanao reached 97.5 percent, and NAIA Terminal 3 saw long check-in lines as early as 4 a.m.",
+      "summary": "Eight official entries, including A Perfect Marriage, The Greatest Showdown, Amir and Haunted Carnival, open nationwide on Christmas Day. The festival runs until Jan. 7, 2027.",
       "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1013469/thousands-troop-to-transport-hubs-for-istmas-break/story/",
-      "spottedOn": "2026-12-23"
+      "sourceUrl": "https://www.gmanetwork.com/news/showbiz/chikaminute/1013384/mmff-2026-here-are-the-8-official-entries-in-this-year-s-film-festival/story/",
+      "spottedOn": "2026-12-22"
+    },
+    {
+      "id": "marcos-christmas-message-2026",
+      "title": "Marcos asks Filipinos to share kindness and hope this Christmas",
+      "category": "News",
+      "summary": "In his Christmas message, President Marcos urged Filipinos to be generous and bring hope to others even in hard times. Vice President Sotto and Cardinal Advincula also issued holiday messages.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/25/2579050/marcos-extend-kindness-generosity-hope-others",
+      "spottedOn": "2026-12-25"
+    },
+    {
+      "id": "christmas-day-weather-easterlies",
+      "title": "PAGASA: Cloudy Christmas Day with isolated rain from the Easterlies",
+      "category": "News",
+      "summary": "Metro Manila and most of the country can expect partly cloudy to cloudy skies with isolated showers or thunderstorms, while Batanes gets light rain from the Amihan. No low-pressure area is being monitored.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/weather/content/1013668/istmas-day-weather-cloudy-with-isolated-rain-over-parts-of-ph/story/",
+      "spottedOn": "2026-12-25"
+    },
+    {
+      "id": "maya-year-end-account-safety-check",
+      "title": "Maya urges a year-end security check as scam attempts climb",
+      "category": "Tech",
+      "summary": "The digital bank cited a report finding 84% of surveyed Filipino adults faced scam attempts this year, up from 77%. It suggests enrolling trusted devices, setting transfer limits and reviewing login history.",
+      "sourceName": "Context.ph",
+      "sourceUrl": "https://context.ph/2026/12/24/maya-urges-users-to-conduct-digital-finance-safety-check-amid-rising-scam-attempts/",
+      "spottedOn": "2026-12-24"
+    },
+    {
+      "id": "batang-pinoy-medal-incentives",
+      "title": "Batang Pinoy medalists receive holiday cash incentives",
+      "category": "Sports",
+      "summary": "Iloilo City will reward its 70 medalists with P2,000 to P5,000 per medal, and Isabela gave out P9 million to athletes and coaches. Quezon City won the overall title with 125 golds.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/24/batang-pinoy-winners-to-get-yuletide-windfall",
+      "spottedOn": "2026-12-24"
+    },
+    {
+      "id": "psc-regional-training-centers-wish",
+      "title": "PSC chief wishes for more regional training centers for athletes",
+      "category": "Sports",
+      "summary": "PSC chairman Pato Gregorio said more provincial sports facilities are the best gift for young athletes, pointing to new hubs in Dagupan, Siargao, Zamboanga City and Candon.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/24/patos-christmas-wish-more-facilities-training-centers-for-filipino-athletes",
+      "spottedOn": "2026-12-24"
+    },
+    {
+      "id": "christmas-heat-index-mindanao",
+      "title": "Danger-level heat index expected in Zamboanga and Cotabato City",
+      "category": "Lifestyle",
+      "summary": "PAGASA sees a 42 degree Celsius heat index in both cities on Christmas Day and advises limiting time outdoors, using hats or umbrellas, and staying hydrated during holiday gatherings.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/weather/content/1013645/danger-level-heat-index-seen-in-zamboanga-city-cotabato-city-on-istmas-day-2026/story/",
+      "spottedOn": "2026-12-24"
     },
     {
       "id": "fitterkarma-tops-billboard-ph-year-end",
@@ -47,31 +83,13 @@
       "spottedOn": "2026-12-21"
     },
     {
-      "id": "us-students-sing-filipino-carols",
-      "title": "Videos of US students singing Filipino Christmas carols win over Pinoys online",
+      "id": "canned-goods-headphones-gift-prank",
+      "title": "Canned goods wrapped as headphones become a viral Christmas gift gag",
       "category": "Social media",
-      "summary": "Clips of American school students performing the traditional carol Sa May Bahay Ang Aming Bati and the classic Pasko Na Naman spread on Facebook and Reddit after Filipino parents abroad shared them for family back home.",
+      "summary": "A creator's Facebook video of a gift that looked like headphones but held two canned goods drew about 3.8 million views and 38,700 reactions.",
       "sourceName": "Interaksyon",
-      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/22/323628/american-students-charm-pinoys-rendition-filipino-christmas-song/",
-      "spottedOn": "2026-12-22"
-    },
-    {
-      "id": "cloudy-christmas-eve-forecast",
-      "title": "PAGASA expects a mostly cloudy Christmas Eve with scattered rains",
-      "category": "News",
-      "summary": "The easterlies will affect most of the country on Christmas Eve, bringing cloudy skies and scattered rains to areas including Bicol, Eastern Visayas and parts of Mindanao. Only Batanes is under the northeast monsoon.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/nation/2026/12/24/2578746/cloudy-christmas-eve-seen",
-      "spottedOn": "2026-12-24"
-    },
-    {
-      "id": "noche-buena-sales-sluggish",
-      "title": "Noche Buena sales stay slow as shoppers buy smaller quantities",
-      "category": "Lifestyle",
-      "summary": "Vendors at San Juan's Agora Market report weak Noche Buena sales, with sliced ham at P240 per kilo. The Department of Agriculture says prices remain within prevailing ranges and supplies are sufficient.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/money/economy/1013167/noche-buena-sales-remain-sluggish-as-shoppers-tighten-budgets/story/",
-      "spottedOn": "2026-12-20"
+      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/21/323840/viral-christmas-gift-prank-headphones-made-of-canned-goods-bring-laughs/",
+      "spottedOn": "2026-12-21"
     }
   ]
 }
