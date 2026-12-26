@@ -1,95 +1,86 @@
 {
-  "updatedAt": "2026-12-25T08:51:48+08:00",
+  "updatedAt": "2026-12-26T08:30:24+08:00",
   "trends": [
     {
-      "id": "sotto-sworn-in-as-16th-vice-president",
-      "title": "Tito Sotto sworn in as the Philippines' 16th vice president",
-      "category": "News",
-      "summary": "Vicente Sotto III took his oath before Senior Associate Justice Marvic Leonen on Dec. 24, a day after both houses of Congress confirmed him. He serves the remainder of the term, which ends June 30, 2028.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/24/2578904/tito-sotto-takes-oath-new-vice-president",
-      "spottedOn": "2026-12-24"
+      "id": "tnt-takes-3-2-lead-pba-finals-christmas",
+      "title": "TNT beats NLEX on Christmas Day for a 3-2 PBA Finals lead",
+      "category": "Sports",
+      "summary": "TNT won Game 5 of the Governors' Cup Finals 83-78 at the Araneta Coliseum after trailing the series 0-2. Jordan Heading scored 22 points off the bench, and TNT can clinch the title in Game 6 on Sunday.",
+      "sourceName": "Inquirer Sports",
+      "sourceUrl": "https://sports.inquirer.net/712765/pba-finals-heading-tnt-play-grinch-ruin-nlexs-christmas-for-3-2-lead",
+      "spottedOn": "2026-12-25"
     },
     {
-      "id": "mmff-2026-opens-christmas-day",
-      "title": "52nd Metro Manila Film Festival opens in cinemas on Christmas Day",
+      "id": "mmff-2026-ticket-perks-program",
+      "title": "MMFF 2026 tickets unlock discounts at partner food and play spots",
       "category": "Entertainment",
-      "summary": "Eight official entries, including A Perfect Marriage, The Greatest Showdown, Amir and Haunted Carnival, open nationwide on Christmas Day. The festival runs until Jan. 7, 2027.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/showbiz/chikaminute/1013384/mmff-2026-here-are-the-8-official-entries-in-this-year-s-film-festival/story/",
-      "spottedOn": "2026-12-22"
+      "summary": "Until Jan. 7, 2027, moviegoers can show an original ticket to any of the eight official MMFF entries at participating brands such as Wendy's, Timezone and Pizza Hut for perks. Each ticket covers one transaction.",
+      "sourceName": "Interaksyon (Philstar)",
+      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/24/323982/how-to-use-your-mmff-2026-movie-ticket-to-get-discounts-and-perks/",
+      "spottedOn": "2026-12-24"
     },
     {
-      "id": "marcos-christmas-message-2026",
-      "title": "Marcos asks Filipinos to share kindness and hope this Christmas",
+      "id": "no-fare-hikes-falling-fuel-prices",
+      "title": "DOTr: No transport fare hikes while fuel prices trend down",
       "category": "News",
-      "summary": "In his Christmas message, President Marcos urged Filipinos to be generous and bring hope to others even in hard times. Vice President Sotto and Cardinal Advincula also issued holiday messages.",
+      "summary": "Transportation Secretary Vince Dizon ruled out fare increases for now. Customs also issued rules for a new executive order that suspends excise tax on eligible LPG and kerosene imports for up to three months.",
       "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/25/2579050/marcos-extend-kindness-generosity-hope-others",
-      "spottedOn": "2026-12-25"
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/26/2579131/no-fare-hikes-amid-falling-fuel-prices-trend",
+      "spottedOn": "2026-12-26"
     },
     {
-      "id": "christmas-day-weather-easterlies",
-      "title": "PAGASA: Cloudy Christmas Day with isolated rain from the Easterlies",
+      "id": "online-firecracker-sales-crackdown",
+      "title": "PNP seizes over 14,600 firecrackers sold online ahead of New Year",
       "category": "News",
-      "summary": "Metro Manila and most of the country can expect partly cloudy to cloudy skies with isolated showers or thunderstorms, while Batanes gets light rain from the Amihan. No low-pressure area is being monitored.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/weather/content/1013668/istmas-day-weather-cloudy-with-isolated-rain-over-parts-of-ph/story/",
+      "summary": "The PNP Anti-Cybercrime Group confiscated 14,638 pyrotechnics in five entrapment operations this week, bringing seizures from online sellers to 27,322 pieces since Nov. 30. Buyers are urged to use licensed sellers only.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/26/2579132/over-14600-firecrackers-seized-online-selling-crackdown",
+      "spottedOn": "2026-12-26"
+    },
+    {
+      "id": "afp-chief-wps-christmas-eve-visit",
+      "title": "AFP chief spends Christmas Eve with troops in the West Philippine Sea",
+      "category": "News",
+      "summary": "Gen. Antonio Nafarrete visited bases on Balabac Island in Palawan and Rizal Reef, inspecting facilities and meeting personnel. The visit was part of activities marking the AFP's 91st founding anniversary.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/26/2579126/afp-chief-visits-west-philippine-sea-bases-christmas-eve",
+      "spottedOn": "2026-12-26"
+    },
+    {
+      "id": "dito-pays-foreign-debt-interest",
+      "title": "Dito Telecommunity taps investor loan to pay P7.6B in interest",
+      "category": "Tech",
+      "summary": "The telco settled about P7.61 billion in interest due to foreign lenders on Dec. 15 using a subordinated loan from its own investors. Its CEO said it will work with lenders on a debt optimization plan.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/business/2026/12/25/2578948/dito-borrows-p76-billion-pay-foreign-debt",
       "spottedOn": "2026-12-25"
     },
     {
-      "id": "maya-year-end-account-safety-check",
-      "title": "Maya urges a year-end security check as scam attempts climb",
-      "category": "Tech",
-      "summary": "The digital bank cited a report finding 84% of surveyed Filipino adults faced scam attempts this year, up from 77%. It suggests enrolling trusted devices, setting transfer limits and reviewing login history.",
-      "sourceName": "Context.ph",
-      "sourceUrl": "https://context.ph/2026/12/24/maya-urges-users-to-conduct-digital-finance-safety-check-amid-rising-scam-attempts/",
-      "spottedOn": "2026-12-24"
+      "id": "dbm-trims-budget-for-infrastructure",
+      "title": "DBM reviews non-essential spending to make room for infrastructure",
+      "category": "News",
+      "summary": "Budget Secretary Kim Robert de Leon said the department is looking for expenses that can be cut without hurting public services. Government spending reached P5.93 trillion through November, per the Treasury.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/26/2579134/dbm-decluttering-gab-make-room-infrastructure",
+      "spottedOn": "2026-12-26"
     },
     {
-      "id": "batang-pinoy-medal-incentives",
-      "title": "Batang Pinoy medalists receive holiday cash incentives",
-      "category": "Sports",
-      "summary": "Iloilo City will reward its 70 medalists with P2,000 to P5,000 per medal, and Isabela gave out P9 million to athletes and coaches. Quezon City won the overall title with 125 golds.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/12/24/batang-pinoy-winners-to-get-yuletide-windfall",
-      "spottedOn": "2026-12-24"
-    },
-    {
-      "id": "psc-regional-training-centers-wish",
-      "title": "PSC chief wishes for more regional training centers for athletes",
-      "category": "Sports",
-      "summary": "PSC chairman Pato Gregorio said more provincial sports facilities are the best gift for young athletes, pointing to new hubs in Dagupan, Siargao, Zamboanga City and Candon.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/12/24/patos-christmas-wish-more-facilities-training-centers-for-filipino-athletes",
-      "spottedOn": "2026-12-24"
-    },
-    {
-      "id": "christmas-heat-index-mindanao",
-      "title": "Danger-level heat index expected in Zamboanga and Cotabato City",
-      "category": "Lifestyle",
-      "summary": "PAGASA sees a 42 degree Celsius heat index in both cities on Christmas Day and advises limiting time outdoors, using hats or umbrellas, and staying hydrated during holiday gatherings.",
+      "id": "weather-dec-26-amihan-easterlies",
+      "title": "PAGASA: Cloudy skies and isolated rain on Dec. 26",
+      "category": "News",
+      "summary": "The Amihan brings light rain to Batanes and the Babuyan Islands, while the Easterlies bring partly cloudy to cloudy skies with isolated showers to Metro Manila and the rest of the country.",
       "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/weather/content/1013645/danger-level-heat-index-seen-in-zamboanga-city-cotabato-city-on-istmas-day-2026/story/",
-      "spottedOn": "2026-12-24"
+      "sourceUrl": "https://www.gmanetwork.com/news/weather/content/1013709/cloudy-skies-rain-seen-over-parts-of-ph-on-dec-26-2026/story/",
+      "spottedOn": "2026-12-25"
     },
     {
-      "id": "fitterkarma-tops-billboard-ph-year-end",
-      "title": "Fitterkarma takes the top two spots on Billboard PH's year-end songs chart",
-      "category": "Music",
-      "summary": "Fitterkarma ranked No. 1 and No. 2 on the 2026 year-end Top Philippine Songs chart, released Dec. 20. Cup of Joe topped the Top Artists list, ahead of Arthur Nery and Fitterkarma.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/21/fitterkarma-scores-double-victory-in-billboard-ph-year-end-chart",
-      "spottedOn": "2026-12-21"
-    },
-    {
-      "id": "canned-goods-headphones-gift-prank",
-      "title": "Canned goods wrapped as headphones become a viral Christmas gift gag",
-      "category": "Social media",
-      "summary": "A creator's Facebook video of a gift that looked like headphones but held two canned goods drew about 3.8 million views and 38,700 reactions.",
-      "sourceName": "Interaksyon",
-      "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2026/12/21/323840/viral-christmas-gift-prank-headphones-made-of-canned-goods-bring-laughs/",
-      "spottedOn": "2026-12-21"
+      "id": "art-of-abanico-filipino-artistry",
+      "title": "Abanico-themed evening in BGC celebrates Filipino artistry",
+      "category": "Lifestyle",
+      "summary": "A Taguig hotel marked its 12th anniversary with The Art of Abanico, featuring a fashion show by Iloilo designer Yepyep Mesina, a live fan-painting demo and a heritage-inspired dinner.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/lifestyle/2026/12/26/2579081/celebration-filipino-artistry",
+      "spottedOn": "2026-12-26"
     }
   ]
 }
