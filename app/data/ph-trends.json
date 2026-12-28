@@ -1,23 +1,41 @@
 {
-  "updatedAt": "2026-12-27T08:17:32+08:00",
+  "updatedAt": "2026-12-28T08:43:21+08:00",
   "trends": [
     {
-      "id": "greatest-showdown-leads-mmff-opening-day",
-      "title": "The Greatest Showdown leads MMFF 2026 opening day box office",
+      "id": "los-salvajes-bravos-mmff-2026-best-picture",
+      "title": "Los Salvajes Bravos named Best Picture at MMFF 2026 awards",
       "category": "Entertainment",
-      "summary": "Vic Sotto and Vice Ganda's film earned an estimated P44 million on Christmas Day, per unofficial Takilya PH tallies. The festival grossed about P100 million on day one, with Metro Manila regular tickets capped at P299 until Jan. 7.",
-      "sourceName": "Inquirer Entertainment",
-      "sourceUrl": "https://entertainment.inquirer.net/695682/the-greatest-showdown-tops-unofficial-mmff-2026-opening-day-standings",
-      "spottedOn": "2026-12-26"
+      "summary": "The period film about Filipinos exhibited in Madrid in 1887 topped the Gabi ng Parangal, with Romnick Sarmenta as Best Actor. Kim Chiu won Best Actress for A Perfect Marriage, and Zig Dulay was Best Director for Amir. The festival runs until Jan. 7.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/artandculture/1013863/mmff-2026-los-salvajes-bravos-wins-best-picture-zig-dulay-is-best-director/story/",
+      "spottedOn": "2026-12-28"
     },
     {
-      "id": "tnt-eyes-title-game-6-pba-finals",
-      "title": "TNT one win from the PBA Governors' Cup title in Game 6 tonight",
+      "id": "tnt-governors-cup-three-peat",
+      "title": "TNT edges NLEX 116-115 for a Governors' Cup three-peat",
       "category": "Sports",
-      "summary": "Leading NLEX 3-2 after an 0-2 start, TNT can clinch its 12th championship in Game 6 at 7 p.m. at the Smart Araneta Coliseum. NLEX remains without Robert Bolick, who has a hamstring injury.",
-      "sourceName": "Daily Tribune",
-      "sourceUrl": "https://tribune.net.ph/2026/12/26/end-or-extend-2",
-      "spottedOn": "2026-12-26"
+      "summary": "After losing the first two games of the Finals, TNT won four straight, closing out Game 6 at the Smart Araneta Coliseum. It is the team's third straight Governors' Cup crown and its 12th PBA title overall.",
+      "sourceName": "GMA News",
+      "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1013859/pba-tnt-rhj-overcome-nlex-to-retain-governors-cup-crown-claim-12th-overall-title/story/",
+      "spottedOn": "2026-12-27"
+    },
+    {
+      "id": "firecracker-injuries-up-65-percent",
+      "title": "Firecracker injuries up 65 percent as PNP steps up crackdown",
+      "category": "News",
+      "summary": "The DOH logged 94 fireworks-related injuries during Christmas week, up from 57 a year earlier. Police say operations against online sellers since Dec. 21 have seized more than 14,600 prohibited items ahead of New Year's Eve.",
+      "sourceName": "Inquirer.net",
+      "sourceUrl": "https://newsinfo.inquirer.net/2364156/pnp-steps-up-crackdown-on-illegal-firecrackers-as-injuries-rise-65",
+      "spottedOn": "2026-12-27"
+    },
+    {
+      "id": "kanlaon-unrest-displaces-families",
+      "title": "Kanlaon unrest keeps nearly 1,000 people in evacuation centers",
+      "category": "News",
+      "summary": "Under alert level 3 since Dec. 22, Mt. Kanlaon logged 138 volcanic quakes in a day, per Phivolcs. Negros Occidental officials counted 989 evacuees in La Castellana, La Carlota and Bago, and a 6-km evacuation radius is advised.",
+      "sourceName": "Philippine Daily Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2364349/mt-kanlaon-unrest-displaces-nearly-1000-in-negros",
+      "spottedOn": "2026-12-28"
     },
     {
       "id": "free-new-years-eve-countdowns-metro-manila",
@@ -29,49 +47,49 @@
       "spottedOn": "2026-12-26"
     },
     {
-      "id": "pnp-shifts-security-focus-new-years-eve",
-      "title": "PNP turns to New Year's Eve security after a calm Christmas",
-      "category": "News",
-      "summary": "Police reported no major incident during Christmas Day. The PNP chief ordered commanders to keep officers visible in transport hubs, malls and other gathering places, working with local governments ahead of New Year's Eve.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/nation/2026/12/27/2579275/pnp-security-shifts-focus-new-years-eve",
+      "id": "media-noche-food-trays-2027",
+      "title": "Media Noche food tray orders open for the 2027 countdown",
+      "category": "Lifestyle",
+      "summary": "A roundup lists about 15 caterers and restaurants taking party tray orders for New Year's Eve, from roast beef combos for 8 to 10 people to seafood and Filipino favorites. Some require down payments and early ordering.",
+      "sourceName": "PhilSTAR Life",
+      "sourceUrl": "https://philstarlife.com/living/787929-food-trays-media-noche-2027",
       "spottedOn": "2026-12-27"
     },
     {
-      "id": "pco-yearender-investment-pledges-2026",
-      "title": "Year-end report tallies 2026 foreign investment pledges",
-      "category": "News",
-      "summary": "The Presidential Communications Office cited about $3.4 billion in pledges and opportunities from the May Japan visit, $2.5 billion from Canadian partners in July, and P41.1 billion from talks at APEC in Shenzhen in November.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/27/2579385/philippines-secures-new-investment-pledges-industries-2026",
-      "spottedOn": "2026-12-27"
-    },
-    {
-      "id": "pulse-asia-preferred-maritime-partners",
-      "title": "Survey: Filipinos favor US and Japan as maritime security partners",
-      "category": "News",
-      "summary": "In a Pulse Asia poll for Stratbase taken Dec. 1 to 7 with 2,400 respondents, 76 percent picked the US and 69 percent Japan as partners in defending Philippine seas, followed by Australia and Canada.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/27/2579392/pinoys-pick-us-japan-defending-philippines-seas-poll",
-      "spottedOn": "2026-12-27"
-    },
-    {
-      "id": "ninetysix-studios-filipino-games",
-      "title": "GenSan indie studio turns Filipino street games into video games",
-      "category": "Tech",
-      "summary": "NinetySix Studios, a team of about 20 in General Santos City, builds games inspired by Langit Lupa and Agawan Buko. Its party game That's My Buko won at Level Up 3.0, and the studio plans to bring its titles to Steam.",
-      "sourceName": "Inquirer Technology",
-      "sourceUrl": "https://technology.inquirer.net/151229/ninetysix-studios-brings-filipino-childhood-to-video-games",
-      "spottedOn": "2026-12-24"
-    },
-    {
-      "id": "billboard-ph-top-artists-2026",
-      "title": "Billboard Philippines names its 2026 Top Artists",
+      "id": "fitterkarma-billboard-ph-year-end",
+      "title": "Fitterkarma tops Billboard Philippines' year-end songs chart",
       "category": "Music",
-      "summary": "Billboard Philippines celebrated the year in OPM at its Off The Charts party in Makati. Its 2026 Top Artists include BINI, SB19, Ben&Ben, IV of Spades, December Avenue and Arthur Nery, and a first Charts Book is due early next year.",
-      "sourceName": "Billboard Philippines",
-      "sourceUrl": "https://billboardphilippines.com/music/features/billboard-philippines-off-the-charts-party-2026-photo-gallery/",
+      "summary": "Pag-Ibig ay Kanibalismo II ranked No. 1 and Kalapastangan No. 2 on the 2026 year-end Philippine songs chart. Cup of Joe led the Top Artists list, followed by Arthur Nery and Fitterkarma.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/21/fitterkarma-scores-double-victory-in-billboard-ph-year-end-chart",
+      "spottedOn": "2026-12-21"
+    },
+    {
+      "id": "dict-third-of-jobs-exposed-to-ai",
+      "title": "DICT: about a third of Philippine jobs are highly exposed to AI",
+      "category": "Tech",
+      "summary": "A DICT official told a House committee that contact centers, which make up most of the IT-BPM workforce, are the most affected segment, and that some IT-BPM firms have already cut jobs as they adopt AI.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/17/a-third-of-jobs-in-the-philippines-highly-exposed-to-ai-dict-tells-house-panel",
       "spottedOn": "2026-12-17"
+    },
+    {
+      "id": "panaon-whale-shark-speed-limit",
+      "title": "Go-slow zones planned to protect Panaon whale sharks",
+      "category": "Lifestyle",
+      "summary": "Boats in Southern Leyte's Panaon Island Protected Seascape will be limited to 10 knots in designated zones during set periods. Researchers recorded 66 whale sharks last season, many bearing propeller scars.",
+      "sourceName": "Philippine Daily Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2364347/speed-limit-set-to-protect-panaon-whale-sharks",
+      "spottedOn": "2026-12-28"
+    },
+    {
+      "id": "doh-holiday-leftovers-food-safety",
+      "title": "DOH reminds families that reheated holiday leftovers are not always safe",
+      "category": "News",
+      "summary": "A DOH doctor warned that repeatedly reheating food does not make it safe. Leftovers should be covered and chilled at 4 degrees Celsius or below, where they keep three to four days, versus about two hours at room temperature.",
+      "sourceName": "Philippine Daily Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2364399/third-times-no-charm-for-pangat-doh-warns",
+      "spottedOn": "2026-12-28"
     },
     {
       "id": "2026-online-trends-yearender",
