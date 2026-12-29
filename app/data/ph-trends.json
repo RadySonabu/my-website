@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-28T08:43:21+08:00",
+  "updatedAt": "2026-12-29T08:08:05+08:00",
   "trends": [
+    {
+      "id": "firecracker-injuries-reach-90",
+      "title": "PNP counts 90 firecracker injuries days before New Year's Eve",
+      "category": "News",
+      "summary": "As of Dec. 28, police logged 69 fireworks-related incidents that hurt at least 90 people, often from picking up unexploded firecrackers. The PNP also recorded 10 cases of indiscriminate firing, with nine suspects arrested.",
+      "sourceName": "Inquirer.net",
+      "sourceUrl": "https://newsinfo.inquirer.net/2364655/90-firecracker-related-injuries-logged-as-of-dec-28-pnp",
+      "spottedOn": "2026-12-28"
+    },
+    {
+      "id": "dost-oras-pinas-on-time-campaign",
+      "title": "DOST launches OrasPinas drive to make Filipino time mean on time",
+      "category": "Lifestyle",
+      "summary": "Running Jan. 1 to 7 for National Time Consciousness Week, the campaign with PAGASA and STII urges Filipinos to treat punctuality as the norm, citing the 2013 law on Philippine Standard Time and the daily cost of traffic delays.",
+      "sourceName": "Inquirer.net",
+      "sourceUrl": "https://newsinfo.inquirer.net/2364709/late-no-more-dost-leads-filipino-time-on-time-campaign",
+      "spottedOn": "2026-12-28"
+    },
+    {
+      "id": "alex-eala-wta-shot-of-the-year",
+      "title": "Alex Eala's forehand named WTA 2026 Shot of the Year",
+      "category": "Sports",
+      "summary": "Her crosscourt winner against Leylah Fernandez at the DC Open got the nod. Eala went on to win her first WTA 500 title in Washington, a run fans also voted WTA 500 Moment of the Year, and rose to a career-high No. 15.",
+      "sourceName": "Inquirer Sports",
+      "sourceUrl": "https://sports.inquirer.net/713063/alex-ealas-crosscourt-forehand-named-2026-shot-of-the-year",
+      "spottedOn": "2026-12-28"
+    },
     {
       "id": "los-salvajes-bravos-mmff-2026-best-picture",
       "title": "Los Salvajes Bravos named Best Picture at MMFF 2026 awards",
@@ -11,22 +38,49 @@
       "spottedOn": "2026-12-28"
     },
     {
-      "id": "tnt-governors-cup-three-peat",
-      "title": "TNT edges NLEX 116-115 for a Governors' Cup three-peat",
-      "category": "Sports",
-      "summary": "After losing the first two games of the Finals, TNT won four straight, closing out Game 6 at the Smart Araneta Coliseum. It is the team's third straight Governors' Cup crown and its 12th PBA title overall.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1013859/pba-tnt-rhj-overcome-nlex-to-retain-governors-cup-crown-claim-12th-overall-title/story/",
-      "spottedOn": "2026-12-27"
+      "id": "nye-countdown-parties-metro-manila",
+      "title": "Free and ticketed NYE countdown concerts line up across Metro Manila",
+      "category": "Lifestyle",
+      "summary": "BGC's free 5th Avenue show features SB19, while Quezon Memorial Circle hosts a free lineup with KZ Tandingan, Skusta Clee and Bamboo. Hotel and resort parties at Okada and Newport World Resorts offer paid options.",
+      "sourceName": "PhilSTAR Life",
+      "sourceUrl": "https://philstarlife.com/news-and-views/874987-list-nye-countdown-parties-around-metro-manila-to-ring-in-2027",
+      "spottedOn": "2026-12-23"
     },
     {
-      "id": "firecracker-injuries-up-65-percent",
-      "title": "Firecracker injuries up 65 percent as PNP steps up crackdown",
+      "id": "fitterkarma-billboard-ph-year-end",
+      "title": "Fitterkarma holds the top two spots on Billboard PH's year-end songs chart",
+      "category": "Music",
+      "summary": "Pag-Ibig ay Kanibalismo II ranked No. 1 and Kalapastangan No. 2 on the 2026 Top Philippine Songs list. Cup of Joe was named the year's top artist, ahead of Arthur Nery and Fitterkarma.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/21/fitterkarma-scores-double-victory-in-billboard-ph-year-end-chart",
+      "spottedOn": "2026-12-21"
+    },
+    {
+      "id": "nbi-raids-ai-deepfake-scam-hub-pampanga",
+      "title": "NBI rescues 22 from an AI deepfake scam hub in Angeles City",
+      "category": "Tech",
+      "summary": "Agents arrested six foreign nationals accused of using AI and deepfakes to pose as US law enforcement officers and extort victims. The NBI said rescued Filipino workers had been coerced, and called it its seventh scam hub operation.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/nation/2026/12/25/2579025/nbi-rescues-22-ai-powered-scam-hub-pampanga",
+      "spottedOn": "2026-12-25"
+    },
+    {
+      "id": "ph-financial-system-hits-39-trillion",
+      "title": "PH financial system resources climb to a record P39.1 trillion",
       "category": "News",
-      "summary": "The DOH logged 94 fireworks-related injuries during Christmas week, up from 57 a year earlier. Police say operations against online sellers since Dec. 21 have seized more than 14,600 prohibited items ahead of New Year's Eve.",
-      "sourceName": "Inquirer.net",
-      "sourceUrl": "https://newsinfo.inquirer.net/2364156/pnp-steps-up-crackdown-on-illegal-firecrackers-as-injuries-rise-65",
-      "spottedOn": "2026-12-27"
+      "summary": "BSP data show resources rose 11 percent year on year in October, the highest since records began in 1970. Banks hold over 84 percent, and digital bank assets more than doubled to about P360 billion.",
+      "sourceName": "Inquirer Business",
+      "sourceUrl": "https://business.inquirer.net/628131/ph-financial-system-resources-hit-a-new-high-of-p-39-trillion",
+      "spottedOn": "2026-12-28"
+    },
+    {
+      "id": "pinoy-internet-memes-2026-yearender",
+      "title": "Year-end roundups revisit the memes Filipinos shared most in 2026",
+      "category": "Social media",
+      "summary": "Lists of the year's online moments recall the 2016 in 2026 nostalgia wave, the Ale TikTok dance trend, AI-generated family skits and the turtle mentality line from the Miss Universe Philippines pageant.",
+      "sourceName": "PhilSTAR Life",
+      "sourceUrl": "https://philstarlife.com/geeky/915505-2026-memes-and-trends-yearender",
+      "spottedOn": "2026-12-24"
     },
     {
       "id": "kanlaon-unrest-displaces-families",
@@ -36,69 +90,6 @@
       "sourceName": "Philippine Daily Inquirer",
       "sourceUrl": "https://newsinfo.inquirer.net/2364349/mt-kanlaon-unrest-displaces-nearly-1000-in-negros",
       "spottedOn": "2026-12-28"
-    },
-    {
-      "id": "free-new-years-eve-countdowns-metro-manila",
-      "title": "Free New Year's Eve countdowns set for Ayala Avenue and BGC",
-      "category": "Lifestyle",
-      "summary": "Ayala Avenue hosts a free countdown with Ben&Ben and Itchyworms, while BGC's NYE at the 5th features SB19 and The Dawn. Hotels and resorts are also offering ticketed dinners and gala parties.",
-      "sourceName": "ABS-CBN Metro.Style",
-      "sourceUrl": "https://metro.style/food/2026/12/26/where-to-celebrate-new-year-s-eve-2026-in-metro-manila-dinners-parties-and-countdown-events-1558",
-      "spottedOn": "2026-12-26"
-    },
-    {
-      "id": "media-noche-food-trays-2027",
-      "title": "Media Noche food tray orders open for the 2027 countdown",
-      "category": "Lifestyle",
-      "summary": "A roundup lists about 15 caterers and restaurants taking party tray orders for New Year's Eve, from roast beef combos for 8 to 10 people to seafood and Filipino favorites. Some require down payments and early ordering.",
-      "sourceName": "PhilSTAR Life",
-      "sourceUrl": "https://philstarlife.com/living/787929-food-trays-media-noche-2027",
-      "spottedOn": "2026-12-27"
-    },
-    {
-      "id": "fitterkarma-billboard-ph-year-end",
-      "title": "Fitterkarma tops Billboard Philippines' year-end songs chart",
-      "category": "Music",
-      "summary": "Pag-Ibig ay Kanibalismo II ranked No. 1 and Kalapastangan No. 2 on the 2026 year-end Philippine songs chart. Cup of Joe led the Top Artists list, followed by Arthur Nery and Fitterkarma.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/21/fitterkarma-scores-double-victory-in-billboard-ph-year-end-chart",
-      "spottedOn": "2026-12-21"
-    },
-    {
-      "id": "dict-third-of-jobs-exposed-to-ai",
-      "title": "DICT: about a third of Philippine jobs are highly exposed to AI",
-      "category": "Tech",
-      "summary": "A DICT official told a House committee that contact centers, which make up most of the IT-BPM workforce, are the most affected segment, and that some IT-BPM firms have already cut jobs as they adopt AI.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/17/a-third-of-jobs-in-the-philippines-highly-exposed-to-ai-dict-tells-house-panel",
-      "spottedOn": "2026-12-17"
-    },
-    {
-      "id": "panaon-whale-shark-speed-limit",
-      "title": "Go-slow zones planned to protect Panaon whale sharks",
-      "category": "Lifestyle",
-      "summary": "Boats in Southern Leyte's Panaon Island Protected Seascape will be limited to 10 knots in designated zones during set periods. Researchers recorded 66 whale sharks last season, many bearing propeller scars.",
-      "sourceName": "Philippine Daily Inquirer",
-      "sourceUrl": "https://newsinfo.inquirer.net/2364347/speed-limit-set-to-protect-panaon-whale-sharks",
-      "spottedOn": "2026-12-28"
-    },
-    {
-      "id": "doh-holiday-leftovers-food-safety",
-      "title": "DOH reminds families that reheated holiday leftovers are not always safe",
-      "category": "News",
-      "summary": "A DOH doctor warned that repeatedly reheating food does not make it safe. Leftovers should be covered and chilled at 4 degrees Celsius or below, where they keep three to four days, versus about two hours at room temperature.",
-      "sourceName": "Philippine Daily Inquirer",
-      "sourceUrl": "https://newsinfo.inquirer.net/2364399/third-times-no-charm-for-pangat-doh-warns",
-      "spottedOn": "2026-12-28"
-    },
-    {
-      "id": "2026-online-trends-yearender",
-      "title": "2016 nostalgia and throwback OPM soundtracks defined 2026 online",
-      "category": "Social media",
-      "summary": "A year-end look at Filipino internet culture says 2026 felt like a return to 2016, with older songs such as Bebot and The Bloomfields' Ale finding new life as TikTok soundtracks.",
-      "sourceName": "PhilSTAR Life",
-      "sourceUrl": "https://philstarlife.com/geeky/915505-2026-memes-and-trends-yearender",
-      "spottedOn": "2026-12-24"
     }
   ]
 }
