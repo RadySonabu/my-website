@@ -1,95 +1,113 @@
 {
-  "updatedAt": "2026-12-29T08:08:05+08:00",
+  "updatedAt": "2026-12-30T08:45:06+08:00",
   "trends": [
     {
-      "id": "firecracker-injuries-reach-90",
-      "title": "PNP counts 90 firecracker injuries days before New Year's Eve",
+      "id": "doh-150-fireworks-injuries",
+      "title": "DOH logs 150 fireworks injuries ahead of New Year's Eve",
       "category": "News",
-      "summary": "As of Dec. 28, police logged 69 fireworks-related incidents that hurt at least 90 people, often from picking up unexploded firecrackers. The PNP also recorded 10 cases of indiscriminate firing, with nine suspects arrested.",
-      "sourceName": "Inquirer.net",
-      "sourceUrl": "https://newsinfo.inquirer.net/2364655/90-firecracker-related-injuries-logged-as-of-dec-28-pnp",
-      "spottedOn": "2026-12-28"
-    },
-    {
-      "id": "dost-oras-pinas-on-time-campaign",
-      "title": "DOST launches OrasPinas drive to make Filipino time mean on time",
-      "category": "Lifestyle",
-      "summary": "Running Jan. 1 to 7 for National Time Consciousness Week, the campaign with PAGASA and STII urges Filipinos to treat punctuality as the norm, citing the 2013 law on Philippine Standard Time and the daily cost of traffic delays.",
-      "sourceName": "Inquirer.net",
-      "sourceUrl": "https://newsinfo.inquirer.net/2364709/late-no-more-dost-leads-filipino-time-on-time-campaign",
-      "spottedOn": "2026-12-28"
-    },
-    {
-      "id": "alex-eala-wta-shot-of-the-year",
-      "title": "Alex Eala's forehand named WTA 2026 Shot of the Year",
-      "category": "Sports",
-      "summary": "Her crosscourt winner against Leylah Fernandez at the DC Open got the nod. Eala went on to win her first WTA 500 title in Washington, a run fans also voted WTA 500 Moment of the Year, and rose to a career-high No. 15.",
-      "sourceName": "Inquirer Sports",
-      "sourceUrl": "https://sports.inquirer.net/713063/alex-ealas-crosscourt-forehand-named-2026-shot-of-the-year",
-      "spottedOn": "2026-12-28"
-    },
-    {
-      "id": "los-salvajes-bravos-mmff-2026-best-picture",
-      "title": "Los Salvajes Bravos named Best Picture at MMFF 2026 awards",
-      "category": "Entertainment",
-      "summary": "The period film about Filipinos exhibited in Madrid in 1887 topped the Gabi ng Parangal, with Romnick Sarmenta as Best Actor. Kim Chiu won Best Actress for A Perfect Marriage, and Zig Dulay was Best Director for Amir. The festival runs until Jan. 7.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/artandculture/1013863/mmff-2026-los-salvajes-bravos-wins-best-picture-zig-dulay-is-best-director/story/",
-      "spottedOn": "2026-12-28"
-    },
-    {
-      "id": "nye-countdown-parties-metro-manila",
-      "title": "Free and ticketed NYE countdown concerts line up across Metro Manila",
-      "category": "Lifestyle",
-      "summary": "BGC's free 5th Avenue show features SB19, while Quezon Memorial Circle hosts a free lineup with KZ Tandingan, Skusta Clee and Bamboo. Hotel and resort parties at Okada and Newport World Resorts offer paid options.",
-      "sourceName": "PhilSTAR Life",
-      "sourceUrl": "https://philstarlife.com/news-and-views/874987-list-nye-countdown-parties-around-metro-manila-to-ring-in-2027",
-      "spottedOn": "2026-12-23"
-    },
-    {
-      "id": "fitterkarma-billboard-ph-year-end",
-      "title": "Fitterkarma holds the top two spots on Billboard PH's year-end songs chart",
-      "category": "Music",
-      "summary": "Pag-Ibig ay Kanibalismo II ranked No. 1 and Kalapastangan No. 2 on the 2026 Top Philippine Songs list. Cup of Joe was named the year's top artist, ahead of Arthur Nery and Fitterkarma.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/21/fitterkarma-scores-double-victory-in-billboard-ph-year-end-chart",
-      "spottedOn": "2026-12-21"
-    },
-    {
-      "id": "nbi-raids-ai-deepfake-scam-hub-pampanga",
-      "title": "NBI rescues 22 from an AI deepfake scam hub in Angeles City",
-      "category": "Tech",
-      "summary": "Agents arrested six foreign nationals accused of using AI and deepfakes to pose as US law enforcement officers and extort victims. The NBI said rescued Filipino workers had been coerced, and called it its seventh scam hub operation.",
+      "summary": "Monitoring through 62 sentinel hospitals since Dec. 21 shows cases up about 36 percent from last year, with most victims children aged 10 to 14. Metro Manila police have seized around P2.1 million in banned firecrackers.",
       "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/nation/2026/12/25/2579025/nbi-rescues-22-ai-powered-scam-hub-pampanga",
-      "spottedOn": "2026-12-25"
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/29/2579771/doh-logs-150-injuries-due-fireworks",
+      "spottedOn": "2026-12-29"
     },
     {
-      "id": "ph-financial-system-hits-39-trillion",
-      "title": "PH financial system resources climb to a record P39.1 trillion",
-      "category": "News",
-      "summary": "BSP data show resources rose 11 percent year on year in October, the highest since records began in 1970. Banks hold over 84 percent, and digital bank assets more than doubled to about P360 billion.",
-      "sourceName": "Inquirer Business",
-      "sourceUrl": "https://business.inquirer.net/628131/ph-financial-system-resources-hit-a-new-high-of-p-39-trillion",
-      "spottedOn": "2026-12-28"
+      "id": "mmff-2026-strong-turnout-greatest-showdown",
+      "title": "MMFF 2026 crowds surge as The Greatest Showdown leads the box office",
+      "category": "Entertainment",
+      "summary": "The MMDA reported opening-day sales up 25 percent and second-day sales up 69 percent from last year. Vice Ganda credited lower ticket prices, capped at P299 in Manila, for the turnout. The festival runs into the first week of January.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/entertainment/2026/12/30/2579998/vice-ganda-surprised-strong-mmff-turnout-lauds-cheaper-tickets",
+      "spottedOn": "2026-12-30"
     },
     {
-      "id": "pinoy-internet-memes-2026-yearender",
-      "title": "Year-end roundups revisit the memes Filipinos shared most in 2026",
+      "id": "brad-pitt-tagalog-scene-cliff-booth",
+      "title": "Brad Pitt's Tagalog lines in a new Netflix film go viral with Filipino viewers",
       "category": "Social media",
-      "summary": "Lists of the year's online moments recall the 2016 in 2026 nostalgia wave, the Ale TikTok dance trend, AI-generated family skits and the turtle mentality line from the Miss Universe Philippines pageant.",
-      "sourceName": "PhilSTAR Life",
-      "sourceUrl": "https://philstarlife.com/geeky/915505-2026-memes-and-trends-yearender",
-      "spottedOn": "2026-12-24"
+      "summary": "In The Further Mis-Adventures of Cliff Booth, Pitt's character answers two hitmen in Filipino. Netizens praised his accent while some asked if AI was involved; there is no confirmation of that, and Filipino actors reportedly coached the lines.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/29/brad-pitts-tagalog-scene-in-cliff-booth-goes-viral-sparks-ai-speculation",
+      "spottedOn": "2026-12-29"
     },
     {
-      "id": "kanlaon-unrest-displaces-families",
-      "title": "Kanlaon unrest keeps nearly 1,000 people in evacuation centers",
-      "category": "News",
-      "summary": "Under alert level 3 since Dec. 22, Mt. Kanlaon logged 138 volcanic quakes in a day, per Phivolcs. Negros Occidental officials counted 989 evacuees in La Castellana, La Carlota and Bago, and a 6-km evacuation radius is advised.",
-      "sourceName": "Philippine Daily Inquirer",
-      "sourceUrl": "https://newsinfo.inquirer.net/2364349/mt-kanlaon-unrest-displaces-nearly-1000-in-negros",
+      "id": "day-of-mourning-alfredo-buenaventura",
+      "title": "Dec. 29 declared a national day of mourning for Alfredo Buenaventura",
+      "category": "Music",
+      "summary": "The National Artist for Music died Dec. 23 at 98 after a career of more than a thousand compositions, including the Kayumanggi Symphony and the opera Mariang Makiling. He was laid to rest at the Libingan ng mga Bayani.",
+      "sourceName": "Inquirer.net",
+      "sourceUrl": "https://newsinfo.inquirer.net/2365120/dec-29-declared-day-of-mourning-for-natl-artist-alfredo-buenaventura",
+      "spottedOn": "2026-12-29"
+    },
+    {
+      "id": "amro-ai-it-bpm-warning",
+      "title": "AMRO warns AI could weaken the Philippines' IT-BPM advantage",
+      "category": "Tech",
+      "summary": "The regional watchdog said AI may shrink the sector's edge from English skills and lower labor costs. IT-BPM employs about 1.9 million Filipinos and earned roughly 40 billion dollars in 2025 exports, per industry group IBPAP.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/28/amro-warns-ai-boom-could-erode-philippine-it-bpm-edge",
       "spottedOn": "2026-12-28"
+    },
+    {
+      "id": "ph-markets-wrap-2026-peso-record-low",
+      "title": "Peso ends 2026 near a record low as the PSEi posts a yearly loss",
+      "category": "News",
+      "summary": "The peso closed the final trading session at P64.28 per dollar after touching an intraday low of P64.485, down 8.8 percent for the year. The PSEi finished at 5,725.05, about 5.4 percent below its 2025 close.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/29/philippine-markets-wrap-2026-stocks-climb-peso-hits-record-low",
+      "spottedOn": "2026-12-29"
+    },
+    {
+      "id": "bsp-december-inflation-forecast",
+      "title": "BSP expects December inflation to ease to between 6.1 and 7.1 percent",
+      "category": "News",
+      "summary": "It would be a third straight month of slower price growth, helped by cheaper fuel, rice and vegetables, after November's 7.4 percent. The policy rate stands at 5.75 percent following five hikes this year.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/29/december-inflation-seen-easing-to-61-71",
+      "spottedOn": "2026-12-29"
+    },
+    {
+      "id": "best-ph-sports-moments-2026",
+      "title": "Year-end lists celebrate Eala, Yulo and Obiena among 2026's top sports moments",
+      "category": "Sports",
+      "summary": "Highlights include Alex Eala's first WTA 500 title, Carlos Yulo's floor and vault golds, EJ Obiena's Asian Games pole vault record of 5.91 m, and Jordan Clarkson becoming the first Filipino on an NBA championship team.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/29/10-best-sports-moments-of-2026",
+      "spottedOn": "2026-12-29"
+    },
+    {
+      "id": "pba-2026-year-in-review",
+      "title": "PBA's 2026 in review: San Miguel, Ginebra and TNT split the crowns",
+      "category": "Sports",
+      "summary": "June Mar Fajardo led San Miguel to a back-to-back Philippine Cup, Justin Brownlee powered Ginebra to the Commissioner's Cup, and TNT rallied from 0-2 down to win the Governors' Cup. Guest teams are off for at least next season.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/29/year-in-review-2026-is-a-golden-celebration-for-pba",
+      "spottedOn": "2026-12-29"
+    },
+    {
+      "id": "larga-pilipinas-stage-one-lucero",
+      "title": "Jericho Jay Lucero wins the Larga Pilipinas cycling opener in Nueva Ecija",
+      "category": "Sports",
+      "summary": "The Go For Gold rider took the 123.4 km stage from Cabanatuan to Cuyapo. Darius John Villasenor finished two seconds back and grabbed the sprint and under-23 leads, while Victoria Sports leads the team race.",
+      "sourceName": "Inquirer Sports",
+      "sourceUrl": "https://sports.inquirer.net/713103/lucero-rules-larga-pilipinas-opener-villasenor-takes-two-classification-leads",
+      "spottedOn": "2026-12-29"
+    },
+    {
+      "id": "cbcp-new-year-letter-digital-addiction",
+      "title": "CBCP New Year letter urges families to put down screens and reconnect",
+      "category": "Lifestyle",
+      "summary": "The bishops' pastoral letter says digital addiction is crowding out meaningful family conversation and flags concern for young people's mental health. It also names cost of living and unemployment as challenges likely to carry into 2027.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/headlines/2026/12/29/2579750/cbcp-digital-addiction-harming-families",
+      "spottedOn": "2026-12-29"
+    },
+    {
+      "id": "opm-releases-2026-roundup",
+      "title": "Year-end roundup names 20 OPM releases that defined 2026",
+      "category": "Music",
+      "summary": "The list includes Ben&Ben's ninth-anniversary anthology, BINI's EP Signals, James Reid's album Honey, I'm Home, Armi Millare's solo debut South Node and Will Ashley's debut Liham.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/29/20-opm-releases-that-made-2026-a-good-year-for-filipino-music",
+      "spottedOn": "2026-12-29"
     }
   ]
 }
