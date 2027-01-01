@@ -1,85 +1,94 @@
 {
-  "updatedAt": "2026-12-31T08:06:45+08:00",
+  "updatedAt": "2027-01-01T08:06:24+08:00",
   "trends": [
     {
-      "id": "pnp-new-year-security-fireworks-injuries",
-      "title": "PNP deploys over 61,000 police as fireworks injuries climb before New Year",
+      "id": "marcos-new-year-message-2027",
+      "title": "Marcos greets 2027 with a call for unity and compassion",
       "category": "News",
-      "summary": "Police spread 61,483 personnel across roads, terminals, churches and tourist spots. The DOH counted 176 fireworks injuries from Dec. 21 to 29, up about 43 percent from last year, with most victims under 18. Seized banned firecrackers are worth around P3.6 million.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/31/2580125/pnp-intensifies-new-year-security",
-      "spottedOn": "2026-12-31"
+      "summary": "In his New Year's Day message, President Marcos urged Filipinos to show more compassion and resilience, use the new year to strengthen bonds with loved ones, and commit to peace, stability and progress.",
+      "sourceName": "Philippine Daily Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2365854/marcos-calls-for-unity-compassion-as-filipinos-welcome-2027",
+      "spottedOn": "2027-01-01"
     },
     {
-      "id": "five-day-long-weekend-welcome-2027",
-      "title": "Filipinos get a five-day long weekend to welcome 2027",
-      "category": "Lifestyle",
-      "summary": "Rizal Day on Dec. 30, the special non-working Dec. 31 and New Year's Day give most workers a break from Dec. 30 to Jan. 3. The DOTr expects more than three million passengers to pass through NAIA over the holiday season.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1014028/filipinos-to-enjoy-5-day-long-weekend-to-welcome-2027/story/",
-      "spottedOn": "2026-12-29"
-    },
-    {
-      "id": "ph-best-asian-games-haul-in-60-years",
-      "title": "Yulo and Obiena lead the Philippines' best Asian Games showing in 60 years",
-      "category": "Sports",
-      "summary": "Year-end reviews highlight a 4-gold, 9-silver, 16-bronze Asian Games haul. Carlos Yulo won floor and vault golds, EJ Obiena defended his pole vault title with a 5.91 m games record, and Jeus Yape took gold in mixed virtual taekwondo.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/sports/othersports/1014162/philippine-national-athletes-strike-big-in-2026/story/",
-      "spottedOn": "2026-12-30"
-    },
-    {
-      "id": "marcos-rizal-day-130th-anniversary",
-      "title": "Marcos marks Rizal's 130th death anniversary with a call to protect freedom",
-      "category": "News",
-      "summary": "Speaking at Rizal Park, the President urged Filipinos to nurture the freedom Rizal fought for and use it for the public good. It was his first public engagement in nearly two weeks.",
-      "sourceName": "The Philippine Star",
-      "sourceUrl": "https://www.philstar.com/headlines/2026/12/31/2580126/marcos-pinoys-fulfill-rizals-aspirations",
-      "spottedOn": "2026-12-31"
-    },
-    {
-      "id": "free-nye-concerts-sb19-bgc-qc-circle",
-      "title": "SB19, Flow G and Bamboo headline free New Year's Eve concerts in Metro Manila",
+      "id": "bini-sb19-grammy-nominations",
+      "title": "BINI and SB19 head into 2027 as first-time Grammy nominees",
       "category": "Music",
-      "summary": "SB19 tops the free countdown concert in BGC, Taguig, while Quezon Memorial Circle lines up KZ Tandingan, Skusta Clee, TJ Monterde, Flow G and Bamboo from 4 p.m. Ayala Avenue in Makati also hosts a free party with fireworks.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/1013886/2027-where-to-ring-in-the-new-year-in-metro-manila/story/",
-      "spottedOn": "2026-12-28"
+      "summary": "Both groups earned nominations in the new Best Asian Pop Music Performance category of the 69th Grammys, BINI for \"Unang Kilig\" and SB19 for \"Visa.\" The ceremony is set for February 2027, capping a year that also saw BINI at Coachella and SB19 at Lollapalooza.",
+      "sourceName": "LionhearTV",
+      "sourceUrl": "https://www.lionheartv.net/2026/12/most-talked-about-showbiz-2026/",
+      "spottedOn": "2026-12-31"
     },
     {
-      "id": "kapuso-countdown-2027-mall-of-asia",
-      "title": "Kapuso Countdown to 2027 brings Alden Richards and Julie Anne San Jose to MOA",
+      "id": "kim-chiu-mmff-best-actress",
+      "title": "Kim Chiu wins her first MMFF Best Actress award",
       "category": "Entertainment",
-      "summary": "GMA's free New Year's Eve show at Seaside Boulevard, SM Mall of Asia, features Alden Richards, Julie Anne San Jose, Christian Bautista and Rayver Cruz. The on-ground program starts at 8 p.m. and the main show at 10:30 p.m.",
-      "sourceName": "GMA News",
-      "sourceUrl": "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/1013886/2027-where-to-ring-in-the-new-year-in-metro-manila/story/",
-      "spottedOn": "2026-12-28"
+      "summary": "Kim Chiu was named Best Actress at the 52nd Metro Manila Film Festival awards night on Dec. 27 for \"A Perfect Marriage,\" less than two weeks after announcing her pregnancy. It was one of the most talked-about showbiz stories of 2026.",
+      "sourceName": "LionhearTV",
+      "sourceUrl": "https://www.lionheartv.net/2026/12/most-talked-about-showbiz-2026/",
+      "spottedOn": "2026-12-31"
     },
     {
-      "id": "eala-centeno-filipinas-year-in-sports",
-      "title": "Eala's top-15 rise and a Women's World Cup berth headline 2026 in PH sports",
-      "category": "Sports",
-      "summary": "Alex Eala won her first WTA 500 title and climbed to a career-high No. 15. Chezka Centeno claimed her third world 9-ball crown, and the Filipinas qualified for the 2027 FIFA Women's World Cup, drawn with the US, Sweden and Ireland.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/30/another-year-to-remember-for-philippine-sports",
-      "spottedOn": "2026-12-30"
-    },
-    {
-      "id": "ph-business-ai-adoption-report-2026",
-      "title": "Survey finds most PH firms use AI for single tasks, not automation",
-      "category": "Tech",
-      "summary": "A new AI adoption report of 237 respondents found 67 percent use AI mainly for individual tasks and only 18 percent have reached workflow automation or agents. Most had no written AI policy, and the top barrier was not knowing where to start.",
-      "sourceName": "Manila Bulletin",
-      "sourceUrl": "https://mb.com.ph/2026/12/30/philippine-businesses-set-to-expand-ai-adoption-as-corporate-use-gains-momentum-in-2027",
-      "spottedOn": "2026-12-30"
-    },
-    {
-      "id": "dfa-protect-filipino-seafarers-attacks",
-      "title": "Philippines presses for protection of Filipino seafarers after ship attacks",
+      "id": "fireworks-injuries-214-new-years-eve",
+      "title": "Fireworks injuries reach 214 as the country rings in 2027",
       "category": "News",
-      "summary": "At least three Filipino seafarers have died in attacks on merchant vessels since September. The DFA raised the issue at the IMO in London, noting that Filipinos make up at least 18 percent of the world's seafarers.",
-      "sourceName": "The Philippine Business and News",
-      "sourceUrl": "https://thephilbiznews.com/2026/12/31/ph-keep-filipino-seafarers-out-of-crossfire/",
+      "summary": "The DOH logged 214 firecracker-related cases and one death as of New Year's Eve, with children making up about 61 percent of the injured. More than 61,000 police were deployed nationwide for the celebrations.",
+      "sourceName": "Philippine Daily Inquirer",
+      "sourceUrl": "https://www.inquirer.net/500449/live-updates-filipinos-welcome-2027/",
+      "spottedOn": "2026-12-31"
+    },
+    {
+      "id": "2027-starts-under-reenacted-budget",
+      "title": "Government starts 2027 on a reenacted budget while the new one awaits signing",
+      "category": "News",
+      "summary": "With the roughly P7.2-trillion 2027 budget still unsigned, the government runs on the 2026 budget for now. The Palace says services will continue and expects the reenactment to last only three to four days.",
+      "sourceName": "NewsLine Philippines",
+      "sourceUrl": "https://newsline.ph/palace-assures-uninterrupted-government-services-as-2026-budget-is-reenacted/",
+      "spottedOn": "2027-01-01"
+    },
+    {
+      "id": "sotto-hopes-kinder-2027",
+      "title": "New Vice President Sotto hopes 2027 will be kinder to Filipinos",
+      "category": "News",
+      "summary": "Tito Sotto, sworn in on Dec. 24 as the 16th Vice President, said he hopes the new year is kinder to the sick, students, teachers, farmers and fisherfolk. He named health, education and agriculture as his focus areas.",
+      "sourceName": "Philippine Daily Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2365794/vp-sotto-hopes-2027-will-be-kinder-to-filipinos",
+      "spottedOn": "2026-12-31"
+    },
+    {
+      "id": "pagasa-cloudy-new-year-first-sunrise",
+      "title": "Cloudy skies and a 6:21 a.m. first sunrise greet the new year",
+      "category": "Lifestyle",
+      "summary": "PAGASA forecast slightly cloudy to cloudy skies with isolated showers for Metro Manila and most areas, and scattered rain over Eastern Samar and Leyte. The first sunrise of 2027 was expected at 6:21 a.m., with no low-pressure areas in sight.",
+      "sourceName": "Philippine Daily Inquirer",
+      "sourceUrl": "https://newsinfo.inquirer.net/2365925/filipinos-to-welcome-2027-under-cloudy-skies-rains-pagasa-says",
+      "spottedOn": "2026-12-31"
+    },
+    {
+      "id": "google-year-in-search-2026-ph",
+      "title": "Gemini, Alex Eala and \"6-7\" top Filipinos' Google searches for 2026",
+      "category": "Tech",
+      "summary": "Google's Year in Search shows Gemini as the most searched term in the Philippines for a second straight year, followed by Alex Eala and \"6-7.\" Eala and Jeo Ong led the personality lists, and eight of the top 10 searched songs were Filipino.",
+      "sourceName": "Manila Bulletin",
+      "sourceUrl": "https://mb.com.ph/2026/12/11/alex-eala-gemini-ai-fifa-world-cup-and-more-top-philippines-2026-google-search-trends",
+      "spottedOn": "2026-12-11"
+    },
+    {
+      "id": "jru-up-titles-hoops-yearender-2026",
+      "title": "JRU ends a 54-year wait and UP reclaims the UAAP crown in 2026 hoops",
+      "category": "Sports",
+      "summary": "JRU won its first NCAA title since 1972 by beating San Beda in Game 3, while UP edged FEU 77-74 for the UAAP Season 89 crown. In the PBA's 50th season, San Miguel, Ginebra and TNT each took a conference title.",
+      "sourceName": "The Philippine Star",
+      "sourceUrl": "https://www.philstar.com/sports/2026/12/31/2580199/yearender-ups-and-downs-mark-philippine-hoops-2026",
+      "spottedOn": "2026-12-31"
+    },
+    {
+      "id": "gilas-pilipinas-tough-2026",
+      "title": "Gilas Pilipinas closes a tough year with key qualifiers ahead",
+      "category": "Sports",
+      "summary": "Gilas went 5-5 in its World Cup qualifying group after close losses to New Zealand and Australia, and exited the Asian Games early. Its last qualifiers are against Jordan on Feb. 26 and Syria on March 1 in Cebu.",
+      "sourceName": "Daily Tribune",
+      "sourceUrl": "https://tribune.net.ph/2026/12/31/gilas-pilipinas-suffers-year-of-heartbreaks",
       "spottedOn": "2026-12-31"
     }
   ]
